@@ -1,0 +1,830 @@
+﻿user_id,recording_id,language,disfluency_type,start_time(s),end_time(s),transcription_snippet,notes,audio_segment_url
+245746,825780,hi,filled_pause,0.0,5.36,कार्ऩी अथझस्या होतekkür अंकि ज़ं सम्छय बहुत Measure loads shows us the limits so we kept on to a look at it whatever.,matched_token=अं,clips/825780_seg0_filled_pause_a6d4b779.wav
+245746,825780,hi,filled_pause,0.0,5.36,कार्ऩी अथझस्या होतekkür अंकि ज़ं सम्छय बहुत Measure loads shows us the limits so we kept on to a look at it whatever.,matched_token=ज़,clips/825780_seg0_filled_pause_b367bee1.wav
+245746,825780,hi,filled_pause,60.72,66.12,तो जब पता जैसी रहात हूँ ना साम बचे साथ कि लम समें,matched_token=हूँ,clips/825780_seg12_filled_pause_3627cb27.wav
+245746,825780,hi,filled_pause,104.66,108.06,बफ्रिए आख्फ ज़ी राद कि आप आप अद कि लम सर मेंने नुव बजाना,matched_token=ज़,clips/825780_seg22_filled_pause_a22f5f99.wav
+245746,825780,hi,filled_pause,172.54,176.66,उनकु लगा के साएद उनको क्यों खत्रा मैंसुज हूँ रहाा था.,matched_token=हूँ,clips/825780_seg32_filled_pause_a0128a51.wav
+245746,825780,hi,hesitation_pause,5.16,5.58,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.1793",gap_clips/825780_gap_true_silence_hesitation_c97ad252.wav
+245746,825780,hi,hesitation_pause,39.48,41.48,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.6075",gap_clips/825780_gap_true_silence_hesitation_e7037309.wav
+245746,825780,hi,hesitation_pause,50.48,52.92,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.6499",gap_clips/825780_gap_true_silence_hesitation_f0ba3c7b.wav
+245746,825780,hi,hesitation_pause,176.46,178.28,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8666",gap_clips/825780_gap_true_silence_hesitation_d42f14ad.wav
+245746,825780,hi,hesitation_pause,193.24,193.92,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5750",gap_clips/825780_gap_true_silence_hesitation_f4fd0e32.wav
+291038,825727,hi,filled_pause,303.41,306.81,वह जाज़ तो को जिस जवग जग़ब में उग्सोए थे,matched_token=ज़,clips/825727_seg20_filled_pause_6a3628f5.wav
+291038,825727,hi,filled_pause,371.72,375.12,मजगत ज़े से पहने लो प�राने लो खरते है ,matched_token=ज़,clips/825727_seg31_filled_pause_21e19294.wav
+291038,825727,hi,hesitation_pause,26.99,40.61,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.4226",gap_clips/825727_gap_true_silence_hesitation_573f5ca7.wav
+291038,825727,hi,hesitation_pause,55.76,59.98,,"gap_label=true_silence_hesitation, rms=0.0020, flatness=0.2870",gap_clips/825727_gap_true_silence_hesitation_1e9897d1.wav
+291038,825727,hi,hesitation_pause,88.91,101.15,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.3318",gap_clips/825727_gap_true_silence_hesitation_ae621531.wav
+291038,825727,hi,hesitation_pause,112.39,119.83,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.7786",gap_clips/825727_gap_true_silence_hesitation_386644f3.wav
+291038,825727,hi,hesitation_pause,120.81,121.31,,"gap_label=true_silence_hesitation, rms=0.0010, flatness=0.3341",gap_clips/825727_gap_true_silence_hesitation_ebe469f7.wav
+291038,825727,hi,hesitation_pause,122.65,125.37,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.4090",gap_clips/825727_gap_true_silence_hesitation_a3b2c848.wav
+291038,825727,hi,hesitation_pause,246.48,246.98,,"gap_label=true_silence_hesitation, rms=0.0053, flatness=0.1616",gap_clips/825727_gap_true_silence_hesitation_ade519c0.wav
+246004,988596,hi,false_start,0.0,2.12,लेगेद हम लोग आँसे चुप-चुपके,matched_token=प-,clips/988596_seg0_false_start_5935f3af.wav
+246004,988596,hi,filled_pause,333.51,336.65,लिए वाग दिर में भे ज़ाना ही चोर दियान ,matched_token=ज़,clips/988596_seg15_filled_pause_563ce985.wav
+246004,988596,hi,hesitation_pause,10.98,87.24,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.4127",gap_clips/988596_gap_true_silence_hesitation_c29bbc14.wav
+246004,988596,hi,hesitation_pause,87.92,104.74,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.1906",gap_clips/988596_gap_true_silence_hesitation_cd902a21.wav
+246004,988596,hi,hesitation_pause,116.01,123.81,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.2614",gap_clips/988596_gap_true_silence_hesitation_b1eb7567.wav
+246004,988596,hi,hesitation_pause,129.32,133.92,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3279",gap_clips/988596_gap_true_silence_hesitation_c4d4b7da.wav
+246004,988596,hi,hesitation_pause,134.76,159.67,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.3655",gap_clips/988596_gap_true_silence_hesitation_4fb30bbc.wav
+246004,988596,hi,hesitation_pause,160.47,166.6,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2282",gap_clips/988596_gap_true_silence_hesitation_4b979b8d.wav
+93626,990175,hi,filled_pause,74.47,79.71,और फिर ज़े से क्या ना कि बच्पन में मुझे मम्मी एक बहुत ही,matched_token=ज़,clips/990175_seg1_filled_pause_c71f2685.wav
+93626,990175,hi,filled_pause,87.99,94.41,उो ताय रेडा करना पूरी है तो वो मुझे धेती ती तो वो मुझे बहुत पुसनते हूँँँँँँ या अगचा डाँडा,matched_token=हूँ,clips/990175_seg4_filled_pause_700fb1af.wav
+93626,990175,hi,filled_pause,146.13,162.07,अदिलों का गर ज़ेना तोरा गली में है तो गली में होते अटे ओते अटे होते एसै हम तो खिलगे में अटे किसी के लिए गर में नहीं नसे एक गर ता असके उनके एब बख्री जोटे के लई के लिए पालते थे.,matched_token=ज़,clips/990175_seg16_filled_pause_8534d36b.wav
+286851,526266,hi,filled_pause,233.46,234.86,उही,matched_token=उह,clips/526266_seg52_filled_pause_f95a53fc.wav
+286851,526266,hi,filled_pause,246.46,247.86,उनके ज़ाए जी,matched_token=ज़,clips/526266_seg62_filled_pause_d78656ec.wav
+286851,526266,hi,filled_pause,443.25,449.89,आपके अंगी साधि उटुगका है अप के अपता च्रान ,matched_token=अं,clips/526266_seg63_filled_pause_d08db6e3.wav
+286851,526266,hi,hesitation_pause,121.73,122.53,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.1946",gap_clips/526266_gap_true_silence_hesitation_acc26561.wav
+286851,526266,hi,hesitation_pause,197.77,198.77,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.3711",gap_clips/526266_gap_true_silence_hesitation_8a840c58.wav
+494,520199,hi,hesitation_pause,418.92,419.92,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/520199_gap_true_silence_hesitation_c456d737.wav
+212729,542785,hi,filled_pause,165.25,172.23,आज़ ऊदी प्यान आपको पसन्.,matched_token=ज़,clips/542785_seg9_filled_pause_6e6b6958.wav
+212729,542785,hi,filled_pause,549.19,553.59,आपी कम लोगन कबर कर लिया है तो फिर आपका दीन सुब हूँ,matched_token=हूँ,clips/542785_seg14_filled_pause_bce4606b.wav
+212729,542785,hi,hesitation_pause,92.46,105.68,,"gap_label=true_silence_hesitation, rms=0.0046, flatness=0.8075",gap_clips/542785_gap_true_silence_hesitation_93dfe9d3.wav
+212729,542785,hi,hesitation_pause,142.82,152.48,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.8879",gap_clips/542785_gap_true_silence_hesitation_59711888.wav
+212729,542785,hi,hesitation_pause,553.39,554.39,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.4797",gap_clips/542785_gap_true_silence_hesitation_34eddd15.wav
+212729,542785,hi,hesitation_pause,555.39,556.39,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5718",gap_clips/542785_gap_true_silence_hesitation_07927137.wav
+218779,494019,hi,filled_pause,398.41,400.81,अगई अपको ज़रूँँ में नै ने स्टाल में वीर करती रती हूँ,matched_token=ज़,clips/494019_seg8_filled_pause_7f0b6447.wav
+218779,494019,hi,filled_pause,398.41,400.81,अगई अपको ज़रूँँ में नै ने स्टाल में वीर करती रती हूँ,matched_token=हूँ,clips/494019_seg8_filled_pause_11980fcc.wav
+218779,494019,hi,filled_pause,406.41,408.81,मेंज में दो वैसे ज़ादा फैशिन होती नहीं है,matched_token=ज़,clips/494019_seg12_filled_pause_ebbb0943.wav
+218779,494019,hi,filled_pause,458.47,460.87,डिज़े अपके साडी ट्रेन पेचलीं,matched_token=ज़,clips/494019_seg22_filled_pause_b894a89d.wav
+218779,494019,hi,hesitation_pause,175.63,184.45,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.9170",gap_clips/494019_gap_true_silence_hesitation_8b6cfbcc.wav
+197862,523045,hi,filled_pause,33.61,41.35,पुरनेई संथर ज़ों ok sir when you play it,matched_token=ज़,clips/523045_seg3_filled_pause_4f646bd6.wav
+197862,523045,hi,filled_pause,135.97,187.72,अगा बी बासन्दादा है जोवनिस्टिंका खबल गाना रप सूम लिस बोल तो है वो तु है वे नहीं पुराना गाना अप पही दिभाजा सकते है तो कोई दीखत नहीं किसे भी मोल में सर पसिन दिटा गाना अही है पुराना वाला मुजिक आटेश्ट जो ,matched_token=अह,clips/523045_seg9_filled_pause_84e23f58.wav
+197862,523045,hi,prolongation,135.97,187.72,अगा बी बासन्दादा है जोवनिस्टिंका खबल गाना रप सूम लिस बोल तो है वो तु है वे नहीं पुराना गाना अप पही दिभाजा सकते है तो कोई दीखत नहीं किसे भी मोल में सर पसिन दिटा गाना अही है पुराना वाला मुजिक आटेश्ट जो ,matched_token=अह,clips/523045_seg9_prolongation_7575d831.wav
+309629,522951,hi,filled_pause,438.15,507.36,अजग के काने तो मेट के वी तीन मेप के होते होते अच्छा उड़ वो मजाणी आता एंदा सुन्ने केलिए अज़ी तोफी के अणदर है ओए बच्छवन में याद नी रेता क्या हूँ वो उस तैं थोड़ी ना और बास मोबाठल्याड टीभी में सुना गरते थ,matched_token=ज़,clips/522951_seg1_filled_pause_4105d8a0.wav
+309629,522951,hi,filled_pause,438.15,507.36,अजग के काने तो मेट के वी तीन मेप के होते होते अच्छा उड़ वो मजाणी आता एंदा सुन्ने केलिए अज़ी तोफी के अणदर है ओए बच्छवन में याद नी रेता क्या हूँ वो उस तैं थोड़ी ना और बास मोबाठल्याड टीभी में सुना गरते थ,matched_token=हूँ,clips/522951_seg1_filled_pause_51a98df3.wav
+98604,254219,hi,filled_pause,71.62,84.42,बोजपूर भीम भेटका सुना हो का शायत कभी है आपने जी जी तो बोजपूर में भोले नाज़ी का मंदे है बोड़ बड़ा मतलप जो एशया को सबसे बढ़ा शिवलिंग बोला जाता जी से,matched_token=ज़,clips/254219_seg11_filled_pause_8c916fe3.wav
+98604,254219,hi,filled_pause,84.02,84.58,पूरे एशया में गर मेजर मेंध करें तो दो मनजी ला जितना बड़ा है नव्ये अगर शिवलिंग जी आपको बेसमें लिए उतरना प्रता है एक फ्लोर उसके बाग भी एक फ्लोर उपर थक भोले नाज़ी रहते है SAPग अगर थक बढ़ा शिवलिंग है तो ब,matched_token=ज़,clips/254219_seg12_filled_pause_0a69e597.wav
+98604,254219,hi,filled_pause,319.46,324.84,रहथ जाडा गंगा आरति का भॉद जादा महत्वे आंस्क्रतिक महत्वे ,matched_token=आं,clips/254219_seg45_filled_pause_7f01f773.wav
+98604,254219,hi,hesitation_pause,26.18,63.3,,"gap_label=true_silence_hesitation, rms=0.0022, flatness=0.7730",gap_clips/254219_gap_true_silence_hesitation_1098c435.wav
+98604,254219,hi,hesitation_pause,274.82,287.08,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.7094",gap_clips/254219_gap_true_silence_hesitation_46f5e834.wav
+98604,254219,hi,hesitation_pause,298.28,301.98,,"gap_label=true_silence_hesitation, rms=0.0034, flatness=0.2144",gap_clips/254219_gap_true_silence_hesitation_85d78ba5.wav
+98604,254219,hi,hesitation_pause,302.64,306.36,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.4640",gap_clips/254219_gap_true_silence_hesitation_a3945f82.wav
+98604,254219,hi,hesitation_pause,306.86,314.2,,"gap_label=true_silence_hesitation, rms=0.0025, flatness=0.4996",gap_clips/254219_gap_true_silence_hesitation_98bdde7d.wav
+98604,254219,hi,hesitation_pause,449.58,450.26,,"gap_label=true_silence_hesitation, rms=0.0084, flatness=0.1701",gap_clips/254219_gap_true_silence_hesitation_ddfc6420.wav
+98604,254219,hi,hesitation_pause,456.62,457.5,,"gap_label=true_silence_hesitation, rms=0.0072, flatness=0.3508",gap_clips/254219_gap_true_silence_hesitation_fdeaa207.wav
+98604,254219,hi,hesitation_pause,473.34,474.34,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.3519",gap_clips/254219_gap_true_silence_hesitation_94c29eb8.wav
+98604,254219,hi,hesitation_pause,528.34,529.58,,"gap_label=true_silence_hesitation, rms=0.0065, flatness=0.2887",gap_clips/254219_gap_true_silence_hesitation_68b30777.wav
+98604,254219,hi,hesitation_pause,568.2,569.16,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7105",gap_clips/254219_gap_true_silence_hesitation_acd576b2.wav
+98604,254219,hi,hesitation_pause,570.82,581.58,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.7721",gap_clips/254219_gap_true_silence_hesitation_efb2a468.wav
+98604,254219,hi,hesitation_pause,611.5,613.16,,"gap_label=true_silence_hesitation, rms=0.0042, flatness=0.6038",gap_clips/254219_gap_true_silence_hesitation_b3c2a1e0.wav
+98604,254219,hi,hesitation_pause,613.9,618.01,,"gap_label=true_silence_hesitation, rms=0.0088, flatness=0.5266",gap_clips/254219_gap_true_silence_hesitation_05afe8f3.wav
+198074,253253,hi,filled_pause,282.26,350.58,बोड़ सुभ्दा वगया है पहले कि अज़ार बूदना लान में लगना नहीं परता है बोड़ दूनो तरफ से जाते है ना तो दूनो तरफ से कम भीर लगता है ना एक अगर है अन पुरना देवी कमन्दी है तुस्मिक बोज़ा दिन गार तुप बहुत जाता भीर,matched_token=ज़,clips/253253_seg10_filled_pause_1779a66c.wav
+198074,253253,hi,filled_pause,350.18,354.3,वो गार पिज़े कितना मुबही भी बन चुका है फिलिम भी वाँ सुटिंग होते रहा ,matched_token=ज़,clips/253253_seg11_filled_pause_a2ef79fd.wav
+198074,253253,hi,filled_pause,353.9,360.03,आज़े लिबान सुभिद तुप तुप आए सुटिप,matched_token=ज़,clips/253253_seg12_filled_pause_0c9caa6e.wav
+198074,253253,hi,hesitation_pause,78.3,228.79,,"gap_label=true_silence_hesitation, rms=0.0009, flatness=0.2581",gap_clips/253253_gap_true_silence_hesitation_6f7b16d8.wav
+247461,351501,hi,filled_pause,185.67,230.06,दीजान प arsen नहीं यही फुलने तेंबाला आ यह खबडा प arsen नहीं पर नहीं तुब पसंख कर गया भूल दीजी आंद यहा एं भींग दीजाँ गया या पिर मां दीजे खी सादे कझवा देट पेक नहीं खीया फुल दिट वुल डीया के आई लेग फ्यawl ,matched_token=आं,clips/351501_seg3_filled_pause_0db17cff.wav
+247461,351501,hi,filled_pause,358.76,361.16,किसी को लगकिओ को अज़शर,matched_token=ज़,clips/351501_seg14_filled_pause_caf5e0b3.wav
+247461,351501,hi,filled_pause,587.56,590.68,ओह पालऑ़ारर की साथई की अब और के लगा Brush,matched_token=ओह,clips/351501_seg31_filled_pause_8a3a98ec.wav
+247461,351501,hi,hesitation_pause,229.94,307.06,,"gap_label=true_silence_hesitation, rms=0.0052, flatness=0.2105",gap_clips/351501_gap_true_silence_hesitation_546f50e5.wav
+247461,351501,hi,hesitation_pause,524.71,527.4,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.2212",gap_clips/351501_gap_true_silence_hesitation_cf240a52.wav
+247461,351501,hi,hesitation_pause,531.32,577.72,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.2842",gap_clips/351501_gap_true_silence_hesitation_85520be6.wav
+246483,350606,hi,filled_pause,163.78,165.64,आंब कि परी लगतारी Essentially,matched_token=आं,clips/350606_seg10_filled_pause_060f2df6.wav
+246483,350606,hi,filled_pause,165.24,169.04,थी आंप उस्ङा बउत कर लीऎ थी च dichtón,matched_token=आं,clips/350606_seg11_filled_pause_f24a2e52.wav
+246483,350606,hi,filled_pause,327.82,340.22,तो उस में आता है के ज़से की हम शाम को ना हम ज़से की जन्यरास करते हैं उसकी तैए तैएरी करना तो हम कर सकते हैं.,matched_token=ज़,clips/350606_seg20_filled_pause_63459256.wav
+246483,350606,hi,filled_pause,455.22,462.62,तिष्तटर के साथ साथ ती की तैएरी करना ज़से की हमारे कोई अपने हो उसके साथ मिल ,matched_token=ज़,clips/350606_seg23_filled_pause_a9747976.wav
+246483,350606,hi,filled_pause,462.22,468.62,ज़से की में बोल रहे हैं की ज़से उसके साथ मिल कर हम कोई तैएरी करते हैं ,matched_token=ज़,clips/350606_seg24_filled_pause_3b534138.wav
+246483,350606,hi,hesitation_pause,478.14,511.5,,"gap_label=true_silence_hesitation, rms=0.0022, flatness=0.4650",gap_clips/350606_gap_true_silence_hesitation_ccc06399.wav
+216849,629904,hi,hesitation_pause,74.66,92.19,,"gap_label=true_silence_hesitation, rms=0.0021, flatness=0.4483",gap_clips/629904_gap_true_silence_hesitation_334605b0.wav
+216849,629904,hi,hesitation_pause,347.27,350.94,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.3265",gap_clips/629904_gap_true_silence_hesitation_b8495ef6.wav
+216849,629904,hi,hesitation_pause,364.04,368.54,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.4632",gap_clips/629904_gap_true_silence_hesitation_43032152.wav
+216849,629904,hi,hesitation_pause,370.92,473.24,,"gap_label=true_silence_hesitation, rms=0.0096, flatness=0.3468",gap_clips/629904_gap_true_silence_hesitation_9011dc33.wav
+216849,629904,hi,hesitation_pause,594.95,596.45,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.9390",gap_clips/629904_gap_true_silence_hesitation_436336f3.wav
+216849,629904,hi,hesitation_pause,599.77,600.55,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.6387",gap_clips/629904_gap_true_silence_hesitation_19a83539.wav
+268903,635909,hi,filled_pause,69.98,79.79,अज़ का में तोपीख है तेवहार यो परमपर हैं.,matched_token=ज़,clips/635909_seg0_filled_pause_fb1e5088.wav
+268903,635909,hi,filled_pause,79.39,87.19,तो उसमें झो फुश्पोण्त है वो है तो कंसा तेवहार आज़ स्वल्प्छी आप शब्ची बड़ा तेवहार लगता है और क्यो ,matched_token=ज़,clips/635909_seg1_filled_pause_9d8bcad0.wav
+268903,635909,hi,filled_pause,423.96,430.64,तो उसप्य ज़े तुलला करना ज़े यह जो साउथ बाले लोग होताया,matched_token=ज़,clips/635909_seg7_filled_pause_612f8579.wav
+318541,989901,hi,filled_pause,188.36,192.76,अपने नहीं हैं तो फिर उनी जेग पुर स्वाज़ पर बआटें यहाँ,matched_token=ज़,clips/989901_seg0_filled_pause_ba3a72bb.wav
+318541,989901,hi,false_start,270.86,272.26,कुन-कुन ,matched_token=न-,clips/989901_seg7_false_start_73aae639.wav
+318541,989901,hi,filled_pause,349.29,391.42,आउ उद़ उद़ उद़ शावने वलड़ आशास दिलावात दितने कि आपने मददद करके बोड़बोड़ कर पी है आशा होथा है ,matched_token=उ उ,clips/989901_seg12_filled_pause_4ac4f0a0.wav
+318541,989901,hi,filled_pause,391.02,421.42,पूँ में जद भी हूँ है अप इनसेटेंट यूगी तेंग कही मैं पाक्के साँ आप कर की मैं युगी तेंग में ही साँपर कर दध पसंप कर तो ज़श्ट लाए की मैं बेटा वचा अथ है अब दात में जो भी बनदे आते हैं तो मैंनो उनको नहीं को च,matched_token=ज़,clips/989901_seg13_filled_pause_fde8e79e.wav
+318541,989901,hi,filled_pause,391.02,421.42,पूँ में जद भी हूँ है अप इनसेटेंट यूगी तेंग कही मैं पाक्के साँ आप कर की मैं युगी तेंग में ही साँपर कर दध पसंप कर तो ज़श्ट लाए की मैं बेटा वचा अथ है अब दात में जो भी बनदे आते हैं तो मैंनो उनको नहीं को च,matched_token=हूँ,clips/989901_seg13_filled_pause_3dec9520.wav
+318541,989901,hi,filled_pause,502.3,510.52,मैं अपके यो वीसे कराँ अँ फुट्र मैं एक आप गर तुब वहां और पर वो साव बिए निनागी ,matched_token=अँ,clips/989901_seg17_filled_pause_7d1f2702.wav
+318541,989901,hi,filled_pause,510.12,542.12,बुला हैं बिल्कुर फिर भी आब रात में नीनाती है तो लोग हाच कर ज़ोग माखते हैं आई दोगाच तु फिर ऐसी नहीं सपर गबे सुभा और मैं पुला कि मैं आपको तु मैं तोवा संथे ख़ोगा आप तो पुरा कैट्षर कर लिए मैं लिए नहीं फिर,matched_token=ज़,clips/989901_seg18_filled_pause_5f93e719.wav
+318541,989901,hi,filled_pause,541.72,589.46,ज़से के ज़श लैक आपने कहा बेगर वाली बाखते हैं तो आजकल क्या हो रान रोड पे बोल सारे बच्छे जो हैं पुटे-चोटे वी आपना कुच-कुच मागते हैं आप पैसे ले के पैसे ले करके ना आपके सामने पैसे लेंगे और और और वांपे सो ,matched_token=ज़,clips/989901_seg19_filled_pause_36f8c39b.wav
+318541,989901,hi,filled_pause,914.34,919.82,तो होताया कि अगर उसके और ज़िसे मैं उसका हेचा लगिन गर तािमपे ,matched_token=ज़,clips/989901_seg45_filled_pause_e29d1d42.wav
+318541,989901,hi,filled_pause,1083.25,1085.65,उसे ज़र पाता तो मुझ्ध उसे ज़ावा...,matched_token=ज़,clips/989901_seg70_filled_pause_df78e55c.wav
+318541,989901,hi,hesitation_pause,860.73,863.35,,"gap_label=true_silence_hesitation, rms=0.0094, flatness=0.4129",gap_clips/989901_gap_true_silence_hesitation_bd8ba2bd.wav
+318541,989901,hi,hesitation_pause,875.97,881.97,,"gap_label=breath_hesitation, rms=0.0198, flatness=0.6607",gap_clips/989901_gap_breath_hesitation_1d180830.wav
+318541,989901,hi,hesitation_pause,886.57,888.89,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.8809",gap_clips/989901_gap_true_silence_hesitation_77b34c76.wav
+318541,989901,hi,hesitation_pause,913.78,914.54,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.2185",gap_clips/989901_gap_true_silence_hesitation_79082518.wav
+318541,989901,hi,hesitation_pause,1039.58,1043.85,,"gap_label=true_silence_hesitation, rms=0.0090, flatness=0.6801",gap_clips/989901_gap_true_silence_hesitation_10512114.wav
+216793,990783,hi,filled_pause,61.98,70.3,तु असको नहीं हुड़ शारा चाखल फ़गे रहा हूँ,matched_token=हूँ,clips/990783_seg23_filled_pause_71ef2718.wav
+216793,990783,hi,filled_pause,272.6,275.0,ज़ेसे ==== me,matched_token=ज़,clips/990783_seg52_filled_pause_7ac926b0.wav
+216793,990783,hi,filled_pause,309.6,314.0,मेरे सात एक बहुत खतरना इंस्टेंट सूना हूँ मैं,matched_token=हूँ,clips/990783_seg65_filled_pause_4bbbb31b.wav
+216793,990783,hi,filled_pause,765.4,770.14,वूल्ले मेरे आंदर देनी ता कि बहुँना है ना डेया बहाँhalf,matched_token=आं,clips/990783_seg102_filled_pause_37a6faa0.wav
+216793,990783,hi,repetition,1075.76,1099.46,लेकिन लेकिन की वर ऐसा वी वतें की चाई थी ये अपने अपने ले जाएूझे हूते ,matched_token=लेकिन लेकिन,clips/990783_seg144_repetition_4c54304b.wav
+216793,990783,hi,filled_pause,1102.46,1107.86,उसका ज़र भ़ा नहीं उरए तर नुक्सान नहीं हूं ञाँची अपनी ज़्िये औई जी़ूँँ ,matched_token=ज़,clips/990783_seg146_filled_pause_d7e2a13b.wav
+216793,990783,hi,hesitation_pause,769.94,770.94,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.2649",gap_clips/990783_gap_true_silence_hesitation_c9922691.wav
+6449,240907,hi,filled_pause,6.23,13.23,अग ज़ा.,matched_token=ज़,clips/240907_seg1_filled_pause_b40e6525.wav
+6449,240907,hi,filled_pause,76.17,92.99,मैं क्या सकता हूँ की मेरे जो कुलेज के तीन सालते ना जिंदिकी से के सब से फवरेट गुल्डन पीरियर्ट कै सकते हूं को और जी सर,matched_token=हूँ,clips/240907_seg6_filled_pause_cc01123d.wav
+6449,240907,hi,filled_pause,260.71,269.11,जैसे के सर्दियो में अगर कोई सोया हूँआ उता था तो एक उसके तन्टा पानी डालती आ ,matched_token=हूँ,clips/240907_seg16_filled_pause_6533fe44.wav
+6449,240907,hi,filled_pause,387.76,393.16,अंतर जान जायों यह तुलना करना जाये आपा ,matched_token=अं,clips/240907_seg29_filled_pause_2968e136.wav
+219548,240909,hi,filled_pause,428.38,477.4,अप बच्या प्रदीखाँ काईप्टावादूईगे नहींच्याज़ाद ते अप ख़े रफ्ते पाण वराग काईप्टाथेगा जो कि अप खा़पी अफते करनी रष्टर होँगे है अप पक आँचा ता ये भी ते उनचर्यागा कोल्लिज्खी मेरी तो यह पनी ही आ,matched_token=ज़,clips/240909_seg17_filled_pause_fc766e2b.wav
+92783,270153,hi,filled_pause,1.8,6.2,तो वो चीज़े सबच्छल ती हमारे लिए ,matched_token=ज़,clips/270153_seg1_filled_pause_b71905e9.wav
+92783,270153,hi,filled_pause,191.54,199.08,पूडी खो मैं शींटके नहाप ड़ी में ज़ी लीं पुडि लीं ,matched_token=ज़,clips/270153_seg15_filled_pause_3caaf39b.wav
+92783,270153,hi,repetition,340.5,342.9,हा हा हा हो तो है,matched_token=हा हा,clips/270153_seg26_repetition_2584d1c5.wav
+92783,270153,hi,filled_pause,352.26,370.7,कुलेज में भी मैं ये चीज़े आप को मिल सकती कुलेज में भी अच्छे गुरुप सरकल बनते कुकि मैं ने अच्छा,matched_token=ज़,clips/270153_seg29_filled_pause_0f63858a.wav
+92783,270153,hi,repetition,432.29,435.69,आ हा हा हा every weekend you can consider yourself as a daily callos ,matched_token=हा हा,clips/270153_seg36_repetition_52516e60.wav
+92783,270153,hi,hesitation_pause,119.59,120.25,,"gap_label=true_silence_hesitation, rms=0.0047, flatness=0.1972",gap_clips/270153_gap_true_silence_hesitation_f4dac8a2.wav
+92783,270153,hi,hesitation_pause,236.25,323.85,,"gap_label=true_silence_hesitation, rms=0.0084, flatness=0.2927",gap_clips/270153_gap_true_silence_hesitation_018cb23d.wav
+147403,270150,hi,hesitation_pause,115.66,148.18,,"gap_label=true_silence_hesitation, rms=0.0016, flatness=0.6968",gap_clips/270150_gap_true_silence_hesitation_27b5aaed.wav
+147403,270150,hi,hesitation_pause,167.57,175.74,,"gap_label=true_silence_hesitation, rms=0.0063, flatness=0.5469",gap_clips/270150_gap_true_silence_hesitation_00b71253.wav
+147403,270150,hi,hesitation_pause,179.63,188.19,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.7257",gap_clips/270150_gap_true_silence_hesitation_0336387a.wav
+147403,270150,hi,hesitation_pause,189.35,189.81,,"gap_label=true_silence_hesitation, rms=0.0011, flatness=0.7330",gap_clips/270150_gap_true_silence_hesitation_dc2b0397.wav
+147403,270150,hi,hesitation_pause,202.94,213.73,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.6030",gap_clips/270150_gap_true_silence_hesitation_9970241d.wav
+147403,270150,hi,hesitation_pause,227.85,228.85,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.3999",gap_clips/270150_gap_true_silence_hesitation_b92db19c.wav
+147403,270150,hi,hesitation_pause,240.14,247.48,,"gap_label=true_silence_hesitation, rms=0.0032, flatness=0.7281",gap_clips/270150_gap_true_silence_hesitation_3136f4fd.wav
+147403,270150,hi,hesitation_pause,298.14,300.84,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.8633",gap_clips/270150_gap_true_silence_hesitation_67699746.wav
+70384,475392,hi,filled_pause,327.12,383.86,तो उस में और कुच आगे नहीं रहा और कुच आगे नहीं रहा क्या अचा अप बस इतना है जा उसके बाद में सब चल रहा है ना चलो बडिया है फिर तो मेरे तो हर दिन आती है भी मैं तो अपने आपने एक छुनोदी हूँ पैदे हूँ उस दिन से ,matched_token=हूँ,clips/475392_seg30_filled_pause_9c19ae67.wav
+70384,475392,hi,hesitation_pause,61.71,72.54,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.5807",gap_clips/475392_gap_true_silence_hesitation_3f40cb15.wav
+70384,475392,hi,hesitation_pause,78.53,84.88,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.1994",gap_clips/475392_gap_true_silence_hesitation_9cc6396b.wav
+70384,475392,hi,hesitation_pause,224.22,228.06,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9335",gap_clips/475392_gap_true_silence_hesitation_143287da.wav
+70384,475392,hi,hesitation_pause,230.66,231.38,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7955",gap_clips/475392_gap_true_silence_hesitation_c54a46ae.wav
+255697,475356,hi,filled_pause,274.94,281.34,बाज़़र,matched_token=ज़,clips/475356_seg2_filled_pause_a967c1f1.wav
+255697,475356,hi,filled_pause,283.94,286.34,पतने भी बाज़र,matched_token=ज़,clips/475356_seg4_filled_pause_3868a050.wav
+255697,475356,hi,filled_pause,285.94,289.34,इसके बाज़ काम पतने कैसेः,matched_token=ज़,clips/475356_seg5_filled_pause_e13602af.wav
+255697,475356,hi,filled_pause,288.94,292.34,अगर कुजि बिलग तोभग तो भी बाज़र थो ओगा खारे गी,matched_token=ज़,clips/475356_seg6_filled_pause_70f732a4.wav
+255697,475356,hi,hesitation_pause,183.18,275.14,,"gap_label=true_silence_hesitation, rms=0.0075, flatness=0.6217",gap_clips/475356_gap_true_silence_hesitation_543182da.wav
+255697,475356,hi,hesitation_pause,298.14,362.74,,"gap_label=true_silence_hesitation, rms=0.0035, flatness=0.7343",gap_clips/475356_gap_true_silence_hesitation_21c8ec32.wav
+217788,255349,hi,filled_pause,0.0,30.28,अँ सबो को एक गर मिल जाना चाही है मेरे एक तो मतलव यह है कि जब मैं उस लाएक हो जाँ की मैं असा कर सकूं तो जितने भी लोग आसे सरके किनारे सोया करते हैं या फिर जीवन यापन करते हैं उसब को एक अच्छा गर दिला सकूं ,matched_token=अँ,clips/255349_seg0_filled_pause_b7aee4b5.wav
+217788,255349,hi,filled_pause,37.56,62.56,यह यहुएई सेवा भाव अव बी तो है जी हैं लोकल वालन्टर आच्छे रहूँ आशा माका मिलने पर तो अवर्षे लेना चाँएं आच्छा और ,matched_token=हूँ,clips/255349_seg2_filled_pause_9e840189.wav
+217788,255349,hi,filled_pause,509.47,514.07,अंहीं मानवता आजके समय में बहत कम हो ती जाहगे है,matched_token=अं,clips/255349_seg37_filled_pause_3de787fa.wav
+217788,255349,hi,filled_pause,587.28,591.68,आपने ज़ाँ खर्म के जाने अंचाने में सब गर्ए लिकवर लिकवर था,matched_token=अं,clips/255349_seg48_filled_pause_0566f9a6.wav
+217788,255349,hi,filled_pause,587.28,591.68,आपने ज़ाँ खर्म के जाने अंचाने में सब गर्ए लिकवर लिकवर था,matched_token=ज़,clips/255349_seg48_filled_pause_e255a6c9.wav
+217788,255349,hi,hesitation_pause,36.88,37.76,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5955",gap_clips/255349_gap_true_silence_hesitation_e44eeeb0.wav
+217788,255349,hi,hesitation_pause,411.94,422.86,,"gap_label=true_silence_hesitation, rms=0.0031, flatness=0.2782",gap_clips/255349_gap_true_silence_hesitation_0a0e7724.wav
+217788,255349,hi,hesitation_pause,562.42,573.91,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.5589",gap_clips/255349_gap_true_silence_hesitation_f772bac1.wav
+147403,255381,hi,filled_pause,521.14,580.73,आजके जीवन में सबकी हल्प करना चे ही अ अगर किसी कोई हम हल्प करेंगे तुसामने भाले कोई खर्वद प्रोब्राम यह किसी भी लिए भीना रीजन से अगर को सेवा करना चे आगर के अगर के अप सोच के गर उगर ज़ुसी सब वोग की जी भीना,matched_token=अ अ,clips/255381_seg16_filled_pause_699a1cca.wav
+147403,255381,hi,filled_pause,521.14,580.73,आजके जीवन में सबकी हल्प करना चे ही अ अगर किसी कोई हम हल्प करेंगे तुसामने भाले कोई खर्वद प्रोब्राम यह किसी भी लिए भीना रीजन से अगर को सेवा करना चे आगर के अगर के अप सोच के गर उगर ज़ुसी सब वोग की जी भीना,matched_token=ज़,clips/255381_seg16_filled_pause_8ca58868.wav
+147403,255381,hi,filled_pause,681.16,696.29,भर्ट्टे सेलिब्रिशन कदना है यह आपको कही मुर पाटी नेना है ता आप आप आप से लुगो को भुटीनल कराज़ी जी है इंको कहाना नी मिलता एक वक्द का.,matched_token=ज़,clips/255381_seg17_filled_pause_3cc59857.wav
+147403,255381,hi,hesitation_pause,53.75,187.8,,"gap_label=breath_hesitation, rms=0.0154, flatness=0.4253",gap_clips/255381_gap_breath_hesitation_b78a49b3.wav
+217689,767685,hi,filled_pause,665.73,732.96,उरतिए तीडन्चर्या उसी शावसे अपको भड़न्डीवी बढ़ट्या यज़ पड़ाए करने का जो दवाब यव परेंस न ढलकतें आप आप पे खुडि दवाव जदाए अपके मन से अप पड़ाए कना चाते तो एक सकतो तीडन्चर्या में कापी बड़ला भी आपी �,matched_token=ज़,clips/767685_seg23_filled_pause_ed7728e1.wav
+288667,767869,hi,filled_pause,207.19,210.21,उसके बाद थोगे सब जी अबजी लेने जानी हूँँ,matched_token=हूँ,clips/767869_seg2_filled_pause_8b311d19.wav
+288667,767869,hi,filled_pause,209.83,212.01,तो सब जी लेका ता हूँँु,matched_token=हूँ,clips/767869_seg3_filled_pause_3613c2f3.wav
+288667,767869,hi,filled_pause,212.85,215.11,उसके अध पनन वेड जाता हूँ ,matched_token=हूँ,clips/767869_seg5_filled_pause_9e7a0bcd.wav
+288667,767869,hi,filled_pause,359.83,412.38,जल्डे उट्डने से तो भो सारी चीजी होती है जो स़ी रवी ज़ा सुड शुवे से अक्सीजन आख्छे विल जाती है जो बहार गूम ने जातो उसका आवरन अच्चल अखता सांटमावल उचके वाद मन हलका हो जाता है और जे से रात मे जे से जागने य,matched_token=ज़,clips/767869_seg13_filled_pause_bd0b9174.wav
+288667,767869,hi,filled_pause,411.98,420.26,नहीं जेसे कि मैं भी बीगे जेसेवे यह एक पहले में एक जामगे ताईम पर में बी अगदे रात क जाक कर पर ताईगे वो और उसके बाद एक बारी अगदे लिसुभे चाला जाता हूँ ,matched_token=हूँ,clips/767869_seg14_filled_pause_1cb2f86b.wav
+288667,767869,hi,hesitation_pause,500.08,510.59,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.2418",gap_clips/767869_gap_true_silence_hesitation_0cb13ee8.wav
+219333,886193,hi,filled_pause,428.54,430.94,जब तक आप अज़षल नहीं होगे आप सीक होगे नहीं,matched_token=ज़,clips/886193_seg42_filled_pause_a39c1c69.wav
+219333,886193,hi,filled_pause,532.0,534.4,मुझे असल लो फील ज़ागे लेए नही,matched_token=ज़,clips/886193_seg58_filled_pause_46ef08cf.wav
+219333,886193,hi,filled_pause,793.95,802.23,ज़से मही हु आपी हो आप,matched_token=ज़,clips/886193_seg62_filled_pause_995d6e5f.wav
+219333,886193,hi,filled_pause,801.83,807.19,ज़से मही हो आपी हो अप सोचे कि हम आपी ज्याब्ब्युल खलाम,matched_token=ज़,clips/886193_seg63_filled_pause_79eef5fb.wav
+219333,886193,hi,filled_pause,806.79,811.35,ज़सा सब खुच करेंगे तो हम भी चाँन्टिस्ट वंजाएंगे,matched_token=ज़,clips/886193_seg64_filled_pause_416d239c.wav
+219333,886193,hi,filled_pause,810.95,830.38,अं अं हा अं जी.,matched_token=अं,clips/886193_seg65_filled_pause_064bd643.wav
+219333,886193,hi,filled_pause,980.09,982.49,जे बि बोड़ अज़े जा जा ड़न्योगा ,matched_token=ज़,clips/886193_seg74_filled_pause_fd68bdb7.wav
+219333,886193,hi,hesitation_pause,260.21,269.21,,"gap_label=true_silence_hesitation, rms=0.0047, flatness=0.3966",gap_clips/886193_gap_true_silence_hesitation_e4046034.wav
+219333,886193,hi,hesitation_pause,274.21,292.71,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.6654",gap_clips/886193_gap_true_silence_hesitation_4a6ac952.wav
+219333,886193,hi,hesitation_pause,294.71,299.49,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.6651",gap_clips/886193_gap_true_silence_hesitation_87583f0a.wav
+232674,888331,hi,filled_pause,90.14,94.54,उनको मतलब भरो साए कि मैं जो भी देशिशन लेता हो आप ज़ही होगा,matched_token=ज़,clips/888331_seg8_filled_pause_087b983c.wav
+232674,888331,hi,repetition,234.73,237.13,हा हा वही-वही,matched_token=हा हा,clips/888331_seg44_repetition_28db24e9.wav
+232674,888331,hi,repetition,236.73,247.03,हा हा हा पिल्क ,matched_token=हा हा,clips/888331_seg45_repetition_a3b69c3a.wav
+232674,888331,hi,filled_pause,261.77,279.49,सब के साथ मुल्ल हमारी तराई बात करना वोई चीज़ा अच्छा लगता है किसी पे दिल्कुन दिल्कुन अच्छा विकती तो बहुत है ,matched_token=ज़,clips/888331_seg53_filled_pause_f3665a27.wav
+232674,888331,hi,filled_pause,314.09,319.32,मैं भी वैई करने किट खुष्टिष करता हूँ,matched_token=हूँ,clips/888331_seg60_filled_pause_a902d6fc.wav
+232674,888331,hi,filled_pause,327.92,333.32,और बुडा आने से उसके लिए ज़ादा सोचना भी नहींची,matched_token=ज़,clips/888331_seg66_filled_pause_f96f8367.wav
+232674,888331,hi,filled_pause,344.46,349.86,और हमारे हमारेवत पेग प्रुबलेमे की हम ज़ादा अवर्तिंख करते है,matched_token=ज़,clips/888331_seg70_filled_pause_561d1d15.wav
+232674,888331,hi,filled_pause,630.49,671.35,तो ये सुत्ता हूँ फिर मैं खुदी पोजीटी बोजाता हूँ कि अगर मेरे बपा ये करते दे तो मैं भी ये कर सकता हूँ ना तो मैं फिर हार नी मानता ये आप जिस को मतला में इंस्पीरेशन मानते है जिज़ से अप सीखे तो उनके सीट्वेश,matched_token=ज़,clips/888331_seg128_filled_pause_800c2c2a.wav
+232674,888331,hi,filled_pause,630.49,671.35,तो ये सुत्ता हूँ फिर मैं खुदी पोजीटी बोजाता हूँ कि अगर मेरे बपा ये करते दे तो मैं भी ये कर सकता हूँ ना तो मैं फिर हार नी मानता ये आप जिस को मतला में इंस्पीरेशन मानते है जिज़ से अप सीखे तो उनके सीट्वेश,matched_token=हूँ,clips/888331_seg128_filled_pause_c658bf8d.wav
+232674,888331,hi,hesitation_pause,33.36,35.24,,"gap_label=true_silence_hesitation, rms=0.0047, flatness=0.2736",gap_clips/888331_gap_true_silence_hesitation_e42f123f.wav
+232674,888331,hi,hesitation_pause,175.98,182.82,,"gap_label=true_silence_hesitation, rms=0.0026, flatness=0.6409",gap_clips/888331_gap_true_silence_hesitation_a311fad2.wav
+232674,888331,hi,hesitation_pause,392.34,454.66,,"gap_label=true_silence_hesitation, rms=0.0053, flatness=0.5435",gap_clips/888331_gap_true_silence_hesitation_ce79fff1.wav
+232674,888331,hi,hesitation_pause,529.43,550.79,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.7532",gap_clips/888331_gap_true_silence_hesitation_ef7b67a6.wav
+232674,888331,hi,hesitation_pause,558.62,563.53,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8804",gap_clips/888331_gap_true_silence_hesitation_de659081.wav
+232674,888331,hi,hesitation_pause,566.23,578.65,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.5565",gap_clips/888331_gap_true_silence_hesitation_ee89d3b7.wav
+232674,888331,hi,hesitation_pause,580.31,581.61,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7159",gap_clips/888331_gap_true_silence_hesitation_4d764002.wav
+232674,888331,hi,hesitation_pause,877.88,878.88,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.3234",gap_clips/888331_gap_true_silence_hesitation_59601547.wav
+232674,888331,hi,hesitation_pause,880.88,890.84,,"gap_label=true_silence_hesitation, rms=0.0052, flatness=0.7571",gap_clips/888331_gap_true_silence_hesitation_b4ea97c9.wav
+232674,888331,hi,hesitation_pause,916.38,917.38,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.4970",gap_clips/888331_gap_true_silence_hesitation_8b1ec745.wav
+232674,888331,hi,hesitation_pause,941.83,954.62,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.6702",gap_clips/888331_gap_true_silence_hesitation_28812c30.wav
+232674,888331,hi,hesitation_pause,962.0,973.59,,"gap_label=true_silence_hesitation, rms=0.0019, flatness=0.5954",gap_clips/888331_gap_true_silence_hesitation_4a2868e4.wav
+232674,888331,hi,hesitation_pause,975.59,992.8,,"gap_label=true_silence_hesitation, rms=0.0019, flatness=0.5867",gap_clips/888331_gap_true_silence_hesitation_fcba16b2.wav
+232674,888331,hi,hesitation_pause,1020.91,1025.49,,"gap_label=true_silence_hesitation, rms=0.0037, flatness=0.5550",gap_clips/888331_gap_true_silence_hesitation_ed1cb329.wav
+232674,888331,hi,hesitation_pause,1028.48,1029.48,,"gap_label=true_silence_hesitation, rms=0.0079, flatness=0.2327",gap_clips/888331_gap_true_silence_hesitation_bde9ef16.wav
+266660,615319,hi,filled_pause,211.81,218.37,एंगा अंडर थासे थाद्ध हार वो भी जी चरा गया याा तफाः अज्मै.,matched_token=अं,clips/615319_seg19_filled_pause_088834d8.wav
+266660,615319,hi,filled_pause,218.23,224.77,तो विलखुल किसी विक खारे को मगगे ती थे आप देर यमगे अंडर थाई नहीं और इंखुल दर इंगि आंदर थाई नहीं.,matched_token=अं,clips/615319_seg20_filled_pause_fda014ac.wav
+266660,615319,hi,filled_pause,218.23,224.77,तो विलखुल किसी विक खारे को मगगे ती थे आप देर यमगे अंडर थाई नहीं और इंखुल दर इंगि आंदर थाई नहीं.,matched_token=आं,clips/615319_seg20_filled_pause_ba843b9d.wav
+266660,615319,hi,hesitation_pause,125.03,129.49,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.8449",gap_clips/615319_gap_true_silence_hesitation_db5f1385.wav
+266660,615319,hi,hesitation_pause,227.57,228.57,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.8841",gap_clips/615319_gap_true_silence_hesitation_094501c8.wav
+362711,738845,hi,filled_pause,79.17,80.57,अच्छा है यह भी सही है कम्सिकम अच्छा है वोईसे इन में वारी पर तो वही परते हुए जो और भी खाने भोचल है है यह से आप ने बता आगया गो ये वुर चेख़े वाली चीज़े है और वोगा आच्छा आगी वोगा था ओ़ा पर तो यह वाली यह ज,matched_token=ज़,clips/738845_seg1_filled_pause_00cb17ba.wav
+362711,738845,hi,filled_pause,137.86,141.72,ने चीज़े आद टल्ताे रया drawings jouk je talerahti hai,matched_token=ज़,clips/738845_seg5_filled_pause_72859999.wav
+362711,738845,hi,filled_pause,243.02,251.52,तो आजी मैं द़़सल शाका हा रिए हूँ,matched_token=हूँ,clips/738845_seg17_filled_pause_292123f8.wav
+362711,738845,hi,filled_pause,280.8,292.24,तह आँ ये प्षाँ प्रुप लिए तह दे प्षाँ जँए के ज़़ से,matched_token=ज़,clips/738845_seg24_filled_pause_1b3faf6c.wav
+362711,738845,hi,filled_pause,484.74,494.14,वाद कर दंगा वी पर थाूँ ऽाते वाद को गॉंगी बहूँ जारन सब दूप.,matched_token=हूँ,clips/738845_seg38_filled_pause_8da71ffb.wav
+362711,738845,hi,filled_pause,505.7,508.14,पर कईवार क्या हूँला है कि,matched_token=हूँ,clips/738845_seg43_filled_pause_df45b8c7.wav
+362711,738845,hi,filled_pause,510.74,515.14,पर मेरे से क्या हूँ रहा है कि मैं काई बार मतलप टोपिक से बाटक जारा हूँ,matched_token=हूँ,clips/738845_seg45_filled_pause_a29d1ecb.wav
+362711,738845,hi,filled_pause,515.74,520.14,यो हूँ रहा है आप आपने देखाओगा बात करने मैं की आसा हूँ रहा है,matched_token=हूँ,clips/738845_seg46_filled_pause_6c8d806d.wav
+362711,738845,hi,filled_pause,796.66,802.26,तो उस में लोग के आप से नमाक जाडा हूँ या यो कुई मसाला कात ठा हो गया,matched_token=हूँ,clips/738845_seg76_filled_pause_83e6d771.wav
+362711,738845,hi,filled_pause,842.32,888.62,अप से सर जी जी जी जी जी अशफल कोषिशों जी कोषिशों से जो सीर करना जी जी सर मेरे से क्या होता है कि में रोटी वनाता हूँ ,matched_token=हूँ,clips/738845_seg86_filled_pause_f0da26d8.wav
+362711,738845,hi,filled_pause,888.98,897.62,तो रोटी सर ताइत वहद वन थी कड़क वहथ होँ जाती है और में आज कम से सर साल गे एक एक दो साल से में बना रा हूँ ,matched_token=हूँ,clips/738845_seg87_filled_pause_5bd8fbc8.wav
+362711,738845,hi,filled_pause,1047.83,1052.24,कुषना कुष बना लिता हूँ सर,matched_token=हूँ,clips/738845_seg108_filled_pause_58a2277a.wav
+362711,738845,hi,filled_pause,1051.84,1057.24,जेसे बन नहीं रोटी सब जी दाल चावा लितना तो बनाहाइ लेता हूँ,matched_token=हूँ,clips/738845_seg109_filled_pause_c06ae1a0.wav
+362711,738845,hi,filled_pause,1060.84,1063.24,वो भी थोड़ा बोड़ बना लेता हूँ,matched_token=हूँ,clips/738845_seg111_filled_pause_a8a95076.wav
+362711,738845,hi,filled_pause,1062.84,1066.24,तो ये सर कए बार गलतीं हूँई,matched_token=हूँ,clips/738845_seg112_filled_pause_0557cf50.wav
+362711,738845,hi,hesitation_pause,18.46,79.37,,"gap_label=breath_hesitation, rms=0.0178, flatness=0.6229",gap_clips/738845_gap_breath_hesitation_567f1476.wav
+362711,738845,hi,hesitation_pause,141.52,142.36,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8915",gap_clips/738845_gap_true_silence_hesitation_2d5d4f75.wav
+362711,738845,hi,hesitation_pause,148.23,152.56,,"gap_label=true_silence_hesitation, rms=0.0023, flatness=0.7996",gap_clips/738845_gap_true_silence_hesitation_db0e2082.wav
+362711,738845,hi,hesitation_pause,157.04,162.84,,"gap_label=true_silence_hesitation, rms=0.0012, flatness=0.7944",gap_clips/738845_gap_true_silence_hesitation_c9e102c9.wav
+362711,738845,hi,hesitation_pause,172.5,181.86,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9797",gap_clips/738845_gap_true_silence_hesitation_8d6a5619.wav
+362711,738845,hi,hesitation_pause,190.96,198.35,,"gap_label=true_silence_hesitation, rms=0.0013, flatness=0.8169",gap_clips/738845_gap_true_silence_hesitation_ca9f4587.wav
+362711,738845,hi,hesitation_pause,207.8,215.11,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9661",gap_clips/738845_gap_true_silence_hesitation_8e6ec099.wav
+362711,738845,hi,hesitation_pause,251.32,252.42,,"gap_label=true_silence_hesitation, rms=0.0078, flatness=0.7166",gap_clips/738845_gap_true_silence_hesitation_98ac2bda.wav
+362711,738845,hi,hesitation_pause,333.48,355.91,,"gap_label=true_silence_hesitation, rms=0.0076, flatness=0.8349",gap_clips/738845_gap_true_silence_hesitation_9524af4a.wav
+362711,738845,hi,hesitation_pause,379.04,380.56,,"gap_label=true_silence_hesitation, rms=0.0068, flatness=0.4854",gap_clips/738845_gap_true_silence_hesitation_9326cf8f.wav
+362711,738845,hi,hesitation_pause,465.66,470.62,,"gap_label=true_silence_hesitation, rms=0.0084, flatness=0.7631",gap_clips/738845_gap_true_silence_hesitation_f5cbc595.wav
+362711,738845,hi,hesitation_pause,514.94,515.94,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/738845_gap_true_silence_hesitation_e2ef2101.wav
+362711,738845,hi,hesitation_pause,888.42,889.18,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/738845_gap_true_silence_hesitation_b5591e11.wav
+362711,738845,hi,hesitation_pause,897.42,898.62,,"gap_label=true_silence_hesitation, rms=0.0074, flatness=0.5439",gap_clips/738845_gap_true_silence_hesitation_52fafe84.wav
+362711,738845,hi,hesitation_pause,922.24,926.52,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.8607",gap_clips/738845_gap_true_silence_hesitation_7c896d2b.wav
+362711,738845,hi,hesitation_pause,932.14,933.6,,"gap_label=true_silence_hesitation, rms=0.0019, flatness=0.8723",gap_clips/738845_gap_true_silence_hesitation_80157ec3.wav
+362711,738845,hi,hesitation_pause,935.34,940.15,,"gap_label=true_silence_hesitation, rms=0.0010, flatness=0.8839",gap_clips/738845_gap_true_silence_hesitation_78c858c6.wav
+362711,738845,hi,hesitation_pause,946.84,947.92,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/738845_gap_true_silence_hesitation_4fb62aa4.wav
+362711,738845,hi,hesitation_pause,948.92,970.7,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.9509",gap_clips/738845_gap_true_silence_hesitation_9e4adbcf.wav
+224142,739630,hi,filled_pause,197.52,204.26,अग हम से ज़ाद़ तो उन लोगो से भी ग़ोटी होगते है और तो की गर डेली खाना बना ना ,matched_token=ज़,clips/739630_seg4_filled_pause_2cb61d4e.wav
+224142,739630,hi,filled_pause,203.86,210.62,वता है कभी नमक चुटटा है कभी नमक ज़ाद़ होगता है और मैग मैं मैं मैं अनबहुक या वो खो भो ,matched_token=ज़,clips/739630_seg5_filled_pause_a531ac10.wav
+224142,739630,hi,filled_pause,325.44,366.31,नहीं नहीं शबोद बगत बार ज़ाए तर खुछ भार आँउग है की दुद आदमी रख दिया है अजुद अंद्यान दिया सुचा है की ज़ाए नगी होगा उबबल ज़ाए दब भुजादुगा तप तब तक दुद गीद गे खे आए से चुच होटे लाता है सम मेर,matched_token=अं,clips/739630_seg11_filled_pause_7e5b971e.wav
+224142,739630,hi,filled_pause,325.44,366.31,नहीं नहीं शबोद बगत बार ज़ाए तर खुछ भार आँउग है की दुद आदमी रख दिया है अजुद अंद्यान दिया सुचा है की ज़ाए नगी होगा उबबल ज़ाए दब भुजादुगा तप तब तक दुद गीद गे खे आए से चुच होटे लाता है सम मेर,matched_token=ज़,clips/739630_seg11_filled_pause_8baa7b4a.wav
+224142,739630,hi,filled_pause,572.71,574.29,ती ज़स्तश tradicional तछ नहीं र ही ँता कि न embroidery,matched_token=ज़,clips/739630_seg26_filled_pause_c9ddc25c.wav
+224142,739630,hi,filled_pause,856.24,893.26,अष्पाल कोसी से अष्पाल कोसी से जो सीक है जो सीक हा वो सेर किजे एख आप अस्ब अप आप अन्वो भटाए जिसे भी अप अपको करने में सप्फाल नहीं हुए उस अनवो को अप साचा किजे ज़से अपने अप आप साचा ख़े कोरे खा़ती होँगा तो ,matched_token=ज़,clips/739630_seg28_filled_pause_f1ece8d8.wav
+224142,739630,hi,filled_pause,892.86,905.38,ज़ी ज़ ,matched_token=ज़,clips/739630_seg29_filled_pause_e559183f.wav
+224142,739630,hi,filled_pause,906.98,915.83,जी मैं अपक न्चला देना ज़ामगा ज़ो आता होता है,matched_token=ज़,clips/739630_seg31_filled_pause_0fc1232b.wav
+224142,739630,hi,filled_pause,959.36,972.17,तो अप अप कुच एड़ कोटो ला ताइप का होगा उसर नापके लिज़े पानी भी उसर नापके डाली है जीसे क्या होगा कि कभी गुटति होंगे संभाणा नहीं होगी,matched_token=ज़,clips/739630_seg33_filled_pause_b572753c.wav
+224142,739630,hi,hesitation_pause,570.17,572.91,,"gap_label=true_silence_hesitation, rms=0.0097, flatness=0.5749",gap_clips/739630_gap_true_silence_hesitation_6cadaa5b.wav
+181294,272241,hi,filled_pause,52.67,56.07,यह ज़ेसे विंश अप फायर होगे सामि वेकनन्द की कितापे,matched_token=ज़,clips/272241_seg6_filled_pause_83168f7d.wav
+181294,272241,hi,repetition,221.44,227.78,हा हा कापी अच्ट लैने लिखी तें ,matched_token=हा हा,clips/272241_seg36_repetition_72870b9e.wav
+181294,272241,hi,filled_pause,543.18,546.22,अही थुन्नात्मक सैली होगी ,matched_token=अह,clips/272241_seg97_filled_pause_b49a5cb3.wav
+181294,272241,hi,prolongation,543.18,546.22,अही थुन्नात्मक सैली होगी ,matched_token=अह,clips/272241_seg97_prolongation_f13198ce.wav
+181294,272241,hi,filled_pause,690.96,700.89,अंगे अस्काअ...,matched_token=अं,clips/272241_seg106_filled_pause_06190d2c.wav
+181294,272241,hi,filled_pause,700.49,703.89,अंगी कि मैं आपको एक अनुबहो पताता हूं,matched_token=अं,clips/272241_seg107_filled_pause_35e33493.wav
+181294,272241,hi,filled_pause,706.49,708.89,कि क्या हूँता,matched_token=हूँ,clips/272241_seg109_filled_pause_8d25f113.wav
+181294,272241,hi,filled_pause,729.49,733.89,उस बक्त मेरे आंदर काप्षी जाड़ अव आगया थे,matched_token=आं,clips/272241_seg116_filled_pause_7c618ad3.wav
+181294,272241,hi,filled_pause,744.49,746.89,अलक से उर्जा आजा जाती थी मेरे आंदर,matched_token=आं,clips/272241_seg121_filled_pause_fe28cd57.wav
+181294,272241,hi,filled_pause,956.16,967.43,तो बाश चंद्र बोज़ ,matched_token=ज़,clips/272241_seg136_filled_pause_c72742d1.wav
+181294,272241,hi,filled_pause,981.03,992.43,अपकिसी बुक को पर लीए तो अपके अंदर एक एनज़ी साव्यखे होगे ,matched_token=अं,clips/272241_seg138_filled_pause_41f0a0d9.wav
+181294,272241,hi,filled_pause,981.03,992.43,अपकिसी बुक को पर लीए तो अपके अंदर एक एनज़ी साव्यखे होगे ,matched_token=ज़,clips/272241_seg138_filled_pause_4012e3f6.wav
+181294,272241,hi,hesitation_pause,55.87,59.22,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8519",gap_clips/272241_gap_true_silence_hesitation_a3961583.wav
+181294,272241,hi,hesitation_pause,60.42,68.19,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9514",gap_clips/272241_gap_true_silence_hesitation_506a6a34.wav
+181294,272241,hi,hesitation_pause,68.89,70.96,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8765",gap_clips/272241_gap_true_silence_hesitation_86fbfb7e.wav
+181294,272241,hi,hesitation_pause,73.36,73.86,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.3447",gap_clips/272241_gap_true_silence_hesitation_4ee4f856.wav
+181294,272241,hi,hesitation_pause,74.66,75.26,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.3397",gap_clips/272241_gap_true_silence_hesitation_0c92f9c6.wav
+181294,272241,hi,hesitation_pause,78.76,79.56,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7928",gap_clips/272241_gap_true_silence_hesitation_2e6307d7.wav
+181294,272241,hi,hesitation_pause,95.09,105.16,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8783",gap_clips/272241_gap_true_silence_hesitation_baecf443.wav
+181294,272241,hi,hesitation_pause,105.66,108.47,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.7165",gap_clips/272241_gap_true_silence_hesitation_19873959.wav
+181294,272241,hi,hesitation_pause,110.27,126.23,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9616",gap_clips/272241_gap_true_silence_hesitation_697ef54c.wav
+181294,272241,hi,hesitation_pause,126.73,127.63,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.6437",gap_clips/272241_gap_true_silence_hesitation_2939f484.wav
+181294,272241,hi,hesitation_pause,128.13,130.07,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.6004",gap_clips/272241_gap_true_silence_hesitation_2158fb14.wav
+181294,272241,hi,hesitation_pause,131.77,135.64,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.6494",gap_clips/272241_gap_true_silence_hesitation_e93db842.wav
+181294,272241,hi,hesitation_pause,141.24,143.89,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8585",gap_clips/272241_gap_true_silence_hesitation_b5e44dbf.wav
+181294,272241,hi,hesitation_pause,146.29,147.29,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.3724",gap_clips/272241_gap_true_silence_hesitation_a96d7fdf.wav
+181294,272241,hi,hesitation_pause,147.99,164.25,,"gap_label=true_silence_hesitation, rms=0.0038, flatness=0.5951",gap_clips/272241_gap_true_silence_hesitation_ec0a56a6.wav
+181294,272241,hi,hesitation_pause,164.85,167.79,,"gap_label=true_silence_hesitation, rms=0.0023, flatness=0.5784",gap_clips/272241_gap_true_silence_hesitation_b4cc4461.wav
+181294,272241,hi,hesitation_pause,168.29,179.42,,"gap_label=true_silence_hesitation, rms=0.0010, flatness=0.7409",gap_clips/272241_gap_true_silence_hesitation_fe39145d.wav
+181294,272241,hi,hesitation_pause,181.82,182.52,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.4791",gap_clips/272241_gap_true_silence_hesitation_ef4ad7d1.wav
+181294,272241,hi,hesitation_pause,188.72,189.72,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.6405",gap_clips/272241_gap_true_silence_hesitation_7fc15d1c.wav
+181294,272241,hi,hesitation_pause,197.72,201.06,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.6326",gap_clips/272241_gap_true_silence_hesitation_3751965c.wav
+181294,272241,hi,hesitation_pause,203.06,215.77,,"gap_label=true_silence_hesitation, rms=0.0009, flatness=0.9023",gap_clips/272241_gap_true_silence_hesitation_9769c93e.wav
+181294,272241,hi,hesitation_pause,216.77,221.64,,"gap_label=true_silence_hesitation, rms=0.0036, flatness=0.6754",gap_clips/272241_gap_true_silence_hesitation_fdad2679.wav
+181294,272241,hi,hesitation_pause,230.58,231.58,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.2352",gap_clips/272241_gap_true_silence_hesitation_e7935820.wav
+181294,272241,hi,hesitation_pause,257.57,260.46,,"gap_label=true_silence_hesitation, rms=0.0034, flatness=0.2945",gap_clips/272241_gap_true_silence_hesitation_accf4b7a.wav
+181294,272241,hi,hesitation_pause,272.06,274.06,,"gap_label=true_silence_hesitation, rms=0.0046, flatness=0.6727",gap_clips/272241_gap_true_silence_hesitation_cd342cea.wav
+181294,272241,hi,hesitation_pause,347.89,348.89,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7420",gap_clips/272241_gap_true_silence_hesitation_a178711b.wav
+181294,272241,hi,hesitation_pause,380.85,381.85,,"gap_label=true_silence_hesitation, rms=0.0049, flatness=0.3851",gap_clips/272241_gap_true_silence_hesitation_a41ae909.wav
+181294,272241,hi,hesitation_pause,422.13,423.13,,"gap_label=true_silence_hesitation, rms=0.0027, flatness=0.7815",gap_clips/272241_gap_true_silence_hesitation_d1a955f0.wav
+181294,272241,hi,hesitation_pause,453.5,463.78,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.8003",gap_clips/272241_gap_true_silence_hesitation_4ea4f1b4.wav
+181294,272241,hi,hesitation_pause,467.78,469.78,,"gap_label=true_silence_hesitation, rms=0.0040, flatness=0.5654",gap_clips/272241_gap_true_silence_hesitation_bfb01a48.wav
+181294,272241,hi,hesitation_pause,665.6,691.16,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.8109",gap_clips/272241_gap_true_silence_hesitation_74b7361e.wav
+181294,272241,hi,hesitation_pause,703.69,704.69,,"gap_label=true_silence_hesitation, rms=0.0034, flatness=0.7368",gap_clips/272241_gap_true_silence_hesitation_6642fd74.wav
+181294,272241,hi,hesitation_pause,716.69,717.69,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8909",gap_clips/272241_gap_true_silence_hesitation_db936a25.wav
+181294,272241,hi,hesitation_pause,728.69,729.69,,"gap_label=true_silence_hesitation, rms=0.0098, flatness=0.4163",gap_clips/272241_gap_true_silence_hesitation_a3bd3497.wav
+181294,272241,hi,hesitation_pause,752.64,754.64,,"gap_label=true_silence_hesitation, rms=0.0009, flatness=0.6972",gap_clips/272241_gap_true_silence_hesitation_efaba4f0.wav
+181294,272241,hi,hesitation_pause,762.64,774.36,,"gap_label=true_silence_hesitation, rms=0.0033, flatness=0.6886",gap_clips/272241_gap_true_silence_hesitation_9737081e.wav
+181294,272241,hi,hesitation_pause,796.04,798.04,,"gap_label=true_silence_hesitation, rms=0.0020, flatness=0.6560",gap_clips/272241_gap_true_silence_hesitation_4a4d3bb9.wav
+181294,272241,hi,hesitation_pause,943.77,956.36,,"gap_label=true_silence_hesitation, rms=0.0024, flatness=0.7170",gap_clips/272241_gap_true_silence_hesitation_fd928fd7.wav
+181294,272241,hi,hesitation_pause,1077.92,1107.43,,"gap_label=true_silence_hesitation, rms=0.0009, flatness=0.7151",gap_clips/272241_gap_true_silence_hesitation_e2843c3d.wav
+18390,282447,hi,filled_pause,78.93,112.01,अखी के आपको या अ़ाई में जाई को जी अपने नोट के मूझे है मुझे एक किताब हैं किटाब इं से तो एक लसीक्रिट एक पाव हैं जी वन आं नहां.,matched_token=आं,clips/282447_seg2_filled_pause_4782f9e0.wav
+18390,282447,hi,filled_pause,111.61,120.01,अगवन बाधा अगर लिए ज़िवान is about to happen.,matched_token=ज़,clips/282447_seg3_filled_pause_7a660fd7.wav
+18390,282447,hi,filled_pause,219.13,287.23,अचा चलिये यह यह एज़वार इंबाद कर लग पसन्दिदा अपकी प्रेईना दाया किताभे कुन्सी है अचलिये में बतादिता हूँ आद्दा योगी एक किताभ है यह दी एक भायोगरफी यह पडनी चाये हर किसी हो यह यह उसके अपर आद्दियात में के अप,matched_token=ज़,clips/282447_seg7_filled_pause_6e1058ed.wav
+18390,282447,hi,filled_pause,219.13,287.23,अचा चलिये यह यह एज़वार इंबाद कर लग पसन्दिदा अपकी प्रेईना दाया किताभे कुन्सी है अचलिये में बतादिता हूँ आद्दा योगी एक किताभ है यह दी एक भायोगरफी यह पडनी चाये हर किसी हो यह यह उसके अपर आद्दियात में के अप,matched_token=हूँ,clips/282447_seg7_filled_pause_fee28979.wav
+18390,282447,hi,filled_pause,366.31,373.61,अंकी इं किताब है अंकी इं किताब है या उड़ुधस बुक यावर्ख़ु.,matched_token=अं,clips/282447_seg15_filled_pause_9a4240c5.wav
+18390,282447,hi,hesitation_pause,128.81,131.19,,"gap_label=true_silence_hesitation, rms=0.0027, flatness=0.5603",gap_clips/282447_gap_true_silence_hesitation_f7cfc868.wav
+18390,282447,hi,hesitation_pause,296.69,300.51,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.1730",gap_clips/282447_gap_true_silence_hesitation_96f8bc22.wav
+213949,270296,hi,filled_pause,415.34,416.74,ज़ाए ,matched_token=ज़,clips/270296_seg9_filled_pause_3dbc215a.wav
+213949,270296,hi,filled_pause,442.68,444.92,आंजी आंजी सब बड़ा,matched_token=आं,clips/270296_seg11_filled_pause_6c3f73d0.wav
+213949,270296,hi,hesitation_pause,444.72,450.48,,"gap_label=true_silence_hesitation, rms=0.0027, flatness=0.1724",gap_clips/270296_gap_true_silence_hesitation_0abf6063.wav
+221790,270291,hi,filled_pause,75.82,78.22,ज़ेसे कोई पारागराफ परटा है,matched_token=ज़,clips/270291_seg6_filled_pause_f870d1da.wav
+221790,270291,hi,filled_pause,447.24,451.06,बड़ीया कैस्टी हुटीये मेरेड लाउगे ज़ा ज़ती हुतीय है उद्टॉब आप मरेड लाउगे ज़ा झ़्टी हूतीये,matched_token=ज़,clips/270291_seg19_filled_pause_47a10490.wav
+221790,270291,hi,hesitation_pause,18.46,34.5,,"gap_label=true_silence_hesitation, rms=0.0064, flatness=0.5902",gap_clips/270291_gap_true_silence_hesitation_dfbd586c.wav
+221790,270291,hi,hesitation_pause,434.14,437.04,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9190",gap_clips/270291_gap_true_silence_hesitation_d434ca91.wav
+221790,270291,hi,hesitation_pause,438.98,441.44,,"gap_label=true_silence_hesitation, rms=0.0010, flatness=0.4196",gap_clips/270291_gap_true_silence_hesitation_2532294a.wav
+221790,270291,hi,hesitation_pause,443.2,444.88,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.1964",gap_clips/270291_gap_true_silence_hesitation_c0a4c0d2.wav
+85943,365033,hi,filled_pause,74.48,87.5,अजी. ज़ि.,matched_token=ज़,clips/365033_seg3_filled_pause_ff789c65.wav
+85943,365033,hi,filled_pause,159.71,168.86,अंजी अंजी,matched_token=अं,clips/365033_seg9_filled_pause_216a13ed.wav
+85943,365033,hi,filled_pause,176.39,182.65,बच्टो के लिए अज्छे है कम्मुटर में आम कोई बी बच्टो को ज़से गेज्म वगेरा थिखा़ सकतें,matched_token=ज़,clips/365033_seg11_filled_pause_fd559c7d.wav
+85943,365033,hi,filled_pause,264.71,295.43,विटनेस वगर अँँँँँँँँँ ,matched_token=अँ,clips/365033_seg17_filled_pause_2e536eec.wav
+85943,365033,hi,filled_pause,295.03,301.01,अज़्ेंको हम जर से फ्री टाम में हमारा पूँझ़से कोई ज़™ से ताम बचागवाया तो ,matched_token=ज़,clips/365033_seg18_filled_pause_3895fcb4.wav
+85943,365033,hi,hesitation_pause,6.92,74.68,,"gap_label=true_silence_hesitation, rms=0.0072, flatness=0.4894",gap_clips/365033_gap_true_silence_hesitation_85409031.wav
+85943,365033,hi,hesitation_pause,201.39,222.84,,"gap_label=true_silence_hesitation, rms=0.0054, flatness=0.2180",gap_clips/365033_gap_true_silence_hesitation_1ddaf40f.wav
+85943,365033,hi,hesitation_pause,303.21,310.77,,"gap_label=true_silence_hesitation, rms=0.0025, flatness=0.7088",gap_clips/365033_gap_true_silence_hesitation_54891c0f.wav
+85943,365033,hi,hesitation_pause,311.77,312.37,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.9027",gap_clips/365033_gap_true_silence_hesitation_c2e614c1.wav
+65646,365059,hi,filled_pause,286.82,295.14,एब आप यह भाटे के अपने जो रईड से हमारी लाइप में केसे अंटर्ट्वेल करते हैं केसे हम भाट चिट करते हैं,matched_token=अं,clips/365059_seg7_filled_pause_e71752bf.wav
+65646,365059,hi,filled_pause,350.96,355.36,तो हमें जाने में कोई लिए कर लेए हमें उसकी दूँरी का अंडाजा हो जाता हैं,matched_token=अं,clips/365059_seg14_filled_pause_70ab7238.wav
+65646,365059,hi,filled_pause,354.96,362.36,कितना क्या करचा होगा करचे कभी अंडाजा यह तरगे समझा में गेजट्स के मजद से लगा सकते हैं,matched_token=अं,clips/365059_seg15_filled_pause_3ac9e05d.wav
+65646,365059,hi,hesitation_pause,122.41,133.79,,"gap_label=true_silence_hesitation, rms=0.0055, flatness=0.2189",gap_clips/365059_gap_true_silence_hesitation_8fa1186a.wav
+65646,365059,hi,hesitation_pause,464.64,465.64,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3887",gap_clips/365059_gap_true_silence_hesitation_66701537.wav
+65646,365059,hi,hesitation_pause,466.64,467.64,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.2032",gap_clips/365059_gap_true_silence_hesitation_1073a309.wav
+252386,661889,hi,filled_pause,850.0,860.4,भी गर था कुल्याम बलास्टिक सर्ज़री कर के भी गूमें थो भी अगर डान देडक केभी ड़ौगा ता ,matched_token=ज़,clips/661889_seg21_filled_pause_8d0d6446.wav
+252386,661889,hi,hesitation_pause,223.49,224.09,,"gap_label=true_silence_hesitation, rms=0.0010, flatness=0.5593",gap_clips/661889_gap_true_silence_hesitation_dc1d38b6.wav
+252386,661889,hi,hesitation_pause,456.28,668.4,,"gap_label=breath_hesitation, rms=0.0170, flatness=0.5398",gap_clips/661889_gap_breath_hesitation_c6806803.wav
+252386,661889,hi,hesitation_pause,915.86,921.14,,"gap_label=true_silence_hesitation, rms=0.0079, flatness=0.4795",gap_clips/661889_gap_true_silence_hesitation_cc34161d.wav
+96636,661767,hi,filled_pause,167.38,253.43,अपको ज़ादा बेटल लगता है मैंगे जो फुन अभी आप यूज कर रहे है ये भी अच्छा है लेकिन आपका जो है कि समार्ट्फौन मों मुझे लेना है एक जो ट्रीम होता है है ये वला मुझे लेना जो मरकेट में जब नहीं आता है तो हम देखते,matched_token=ज़,clips/661767_seg1_filled_pause_f961f574.wav
+96636,661767,hi,filled_pause,557.32,564.52,नोंगे बूगल के तूए आप फेज़वो के तूए वीट्यो अंगा पहले से पाभ बागत कर सकते थे,matched_token=अं,clips/661767_seg5_filled_pause_7461b831.wav
+96636,661767,hi,filled_pause,557.32,564.52,नोंगे बूगल के तूए आप फेज़वो के तूए वीट्यो अंगा पहले से पाभ बागत कर सकते थे,matched_token=ज़,clips/661767_seg5_filled_pause_7b61e6fa.wav
+96636,661767,hi,filled_pause,564.12,570.52,इब यूख रोग अज़े चाट वेल आप आप आप आप ने वो नहीं लिए लगता के अप विधने से बहुत दिन से नहीं मिले लेए ,matched_token=ज़,clips/661767_seg6_filled_pause_7f7aed6e.wav
+96636,661767,hi,filled_pause,707.26,711.9,जज़ज़,matched_token=ज़,clips/661767_seg12_filled_pause_48a8f971.wav
+96636,661767,hi,filled_pause,711.5,718.08,जजज़,matched_token=ज़,clips/661767_seg13_filled_pause_f226cb4a.wav
+96636,661767,hi,filled_pause,717.68,720.08,जजज़,matched_token=ज़,clips/661767_seg14_filled_pause_a03d812f.wav
+96636,661767,hi,filled_pause,779.47,784.11,एक होगा अंटर्तिम्मेद जे से अफ प्रे इसम्पल तीभी होगे ,matched_token=अं,clips/661767_seg16_filled_pause_b748fd5e.wav
+96636,661767,hi,filled_pause,896.86,901.46,रघिज़ रख़ाद की रख़ाद के रख़ाद की तिप्स देना,matched_token=ज़,clips/661767_seg28_filled_pause_2230fb9d.wav
+96636,661767,hi,filled_pause,1063.95,1112.79,अप दिय द्रटका तो उणछ़ना साथ हैंगे आप चिश में जी जिजिज़ के बआदकर के भजग अगज़ अगज़ डागा अप सोंः यड़ कर थहाँन इप दीटगा तो भग्फ री नफवी न कुझड़ा आप दईप देड़ पड्र्छाँ. उउउउउउउउउउ�,matched_token=ज़,clips/661767_seg34_filled_pause_214ba529.wav
+96636,661767,hi,hesitation_pause,885.8,890.58,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.3961",gap_clips/661767_gap_true_silence_hesitation_e3b05de7.wav
+96636,661767,hi,hesitation_pause,931.18,975.98,,"gap_label=true_silence_hesitation, rms=0.0027, flatness=0.5042",gap_clips/661767_gap_true_silence_hesitation_7b2e3df2.wav
+98827,239492,hi,filled_pause,16.94,39.83,अंठ अंठ थोडा अप कावाज किल्ईट नहीं आए अा पढ़ुसियो से मिल्कर अपना परीचाई देना ,matched_token=अं,clips/239492_seg0_filled_pause_36e75a9f.wav
+98827,239492,hi,filled_pause,359.55,363.95,वुराने मुहलेंगे जा करातेता हँभागा के याद तो ज़़ूर आथा है,matched_token=ज़,clips/239492_seg4_filled_pause_739edf09.wav
+98827,239492,hi,filled_pause,363.55,388.81,ज़़ी बूलें,matched_token=ज़,clips/239492_seg5_filled_pause_d789bafc.wav
+215819,241695,hi,filled_pause,0.0,5.28,अभी अदर प्रट्रब्म �今लगा हूँँ ज़ाराँ ज़ाराँ की लेए अगा ,matched_token=ज़,clips/241695_seg0_filled_pause_81262079.wav
+215819,241695,hi,filled_pause,0.0,5.28,अभी अदर प्रट्रब्म �今लगा हूँँ ज़ाराँ ज़ाराँ की लेए अगा ,matched_token=हूँ,clips/241695_seg0_filled_pause_51eb98b6.wav
+215819,241695,hi,filled_pause,30.29,41.76,हलो स्री माँः आप सुअंपार हैं आँ ...,matched_token=अं,clips/241695_seg7_filled_pause_32304c12.wav
+215819,241695,hi,filled_pause,83.31,87.7,हा इं और जरुथार वे ज़िए से हो गाम आयें ये...,matched_token=ज़,clips/241695_seg14_filled_pause_5bf05183.wav
+215819,241695,hi,hesitation_pause,14.48,17.17,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.6178",gap_clips/241695_gap_true_silence_hesitation_d85de04d.wav
+215819,241695,hi,hesitation_pause,104.06,118.13,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.3121",gap_clips/241695_gap_true_silence_hesitation_1bfde849.wav
+217898,350297,hi,filled_pause,47.45,102.52,अपन सबना देखते हो सब ज़रूर होते तो ताईम लखता है पर होते ज़रूर है अपनको भी पेसिंस रहना परता है भोड वो हो जाखता है यसर नहीं है सबने सचोते है,matched_token=ज़,clips/350297_seg7_filled_pause_5ea23226.wav
+217898,350297,hi,filled_pause,133.96,139.36,आप लाइप कोंँन सचोत में तो में भी गई हों लेकि बहुद बात्तो नहीं पर टीं चार भारी गई हूँ,matched_token=हूँ,clips/350297_seg12_filled_pause_dd291c5d.wav
+217898,350297,hi,filled_pause,267.86,271.5,अह काने का नहीं होतें वो साई जेगा होते है ,matched_token=अह,clips/350297_seg13_filled_pause_f5754488.wav
+217898,350297,hi,prolongation,267.86,271.5,अह काने का नहीं होतें वो साई जेगा होते है ,matched_token=अह,clips/350297_seg13_prolongation_56b05903.wav
+217898,350297,hi,filled_pause,271.1,287.28,अह अह अह उह अह उह आग ज्चा लगते की वो इक भी वो था है नहीं गोड़ा हो गदा है ,matched_token=अह,clips/350297_seg14_filled_pause_9025b87d.wav
+217898,350297,hi,filled_pause,271.1,287.28,अह अह अह उह अह उह आग ज्चा लगते की वो इक भी वो था है नहीं गोड़ा हो गदा है ,matched_token=उह,clips/350297_seg14_filled_pause_c116a8f8.wav
+217898,350297,hi,prolongation,271.1,287.28,अह अह अह उह अह उह आग ज्चा लगते की वो इक भी वो था है नहीं गोड़ा हो गदा है ,matched_token=अह,clips/350297_seg14_prolongation_d88dce2d.wav
+217898,350297,hi,filled_pause,377.31,411.1,अपन कही पी चा सकते है कोई रुकता भी नहीं है बोलते ना मेरा पैसा मैं कही भी नवेस्ट करूं तो वो सब से बड़ी चीजे आजकल नहीं मैं बरकिंग में हूँ बड़ अभी नहीं हूँ रिसेंटली कुई मैं आई बता है बच्छे चोते होते है त,matched_token=हूँ,clips/350297_seg16_filled_pause_7ed1a44c.wav
+217898,350297,hi,hesitation_pause,102.32,105.66,,"gap_label=true_silence_hesitation, rms=0.0080, flatness=0.5429",gap_clips/350297_gap_true_silence_hesitation_f958813d.wav
+217898,350297,hi,hesitation_pause,125.61,132.16,,"gap_label=true_silence_hesitation, rms=0.0035, flatness=0.4863",gap_clips/350297_gap_true_silence_hesitation_ac53f2e0.wav
+229645,350347,hi,filled_pause,342.38,383.46,तो बोज़ा लिए चीजे है और इस में आपका इसे सस्करने के लिए क्या करदम उठाए जास सक्त नहीं इस में चर्चा करना तो आप इसे अप एसा पुच भगरा में हिसा ले अपिर आपका किड्ये देखने का माने है तो इस में आप कैसा करदम उठा,matched_token=ज़,clips/350347_seg9_filled_pause_49ba48a6.wav
+229645,350347,hi,filled_pause,383.06,422.88,ऑसे च़रूड यह पएसा सहीवात है अप ज़ाँब नहीं करते है नहीं तो ूछ से आप तब तर को सकतें है वैलगखळ कर ताम भी आजाए तो आप कर ओए सकते है और आप करी सक्त है ,matched_token=ज़,clips/350347_seg10_filled_pause_f2becd6f.wav
+9910,269794,hi,filled_pause,19.01,32.9,अपने कब आपकु इतना मप्टल्ग यह आद है अके चलिए तीक है मैं करता हूँ इस्टाथ ,matched_token=हूँ,clips/269794_seg2_filled_pause_b5f935d1.wav
+9910,269794,hi,filled_pause,51.46,55.86,तो उच्टाम पर हा इतने जाता हमारे पस पैसे नहीं हूँ करते थे ,matched_token=हूँ,clips/269794_seg5_filled_pause_f0b2ff70.wav
+9910,269794,hi,filled_pause,139.18,169.58,तो मिलते भी तो बहुती नाके बरवर पैसे मिलते थी तो वो अन्वाब काफी अग्षाइट आब जब भी उसको में यात करते हैं उसके बारे में बात करते हैं तो एक अलगी लेवल का एक फील आता हैं अंदर से कि हैं यह सा भी ताम ता कि हमा,matched_token=अं,clips/269794_seg22_filled_pause_1efa55fc.wav
+9910,269794,hi,repetition,246.1,345.13,रदी ये रदी ये जान्त्र सभी के साथ यह साथ होताया जो मिडल्कलाष से होते है अचा आचा हा हा आचा ये ये ये जैजे ये ये ये जे एजे ये जे.,matched_token=हा हा,clips/269794_seg24_repetition_29199794.wav
+9910,269794,hi,filled_pause,407.73,413.25,और अँस टाम दोरुपे लकते थे दोरुपे में पतानी क्या क्या चीजिः आँद होता,matched_token=अँ,clips/269794_seg26_filled_pause_933e1384.wav
+9910,269794,hi,filled_pause,473.54,486.02,एसा होता है मतला अपुकी भिएःार के लोग ज़रत तर ये जफुजो अच्ट्बुट आच्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्टय़य़,matched_token=ज़,clips/269794_seg32_filled_pause_681877bf.wav
+91223,269383,hi,filled_pause,0.0,8.45,इंगी ये आई बारी तोफिख के जो कि अफाद पहली बार ते अहार कानबार,matched_token=अह,clips/269383_seg0_filled_pause_ef0e2564.wav
+91223,269383,hi,prolongation,0.0,8.45,इंगी ये आई बारी तोफिख के जो कि अफाद पहली बार ते अहार कानबार,matched_token=अह,clips/269383_seg0_prolongation_60ac70a1.wav
+91223,269383,hi,filled_pause,69.75,78.16,इख अख नेज़hare़ ,matched_token=ज़,clips/269383_seg6_filled_pause_b9507c2a.wav
+91223,269383,hi,filled_pause,87.73,89.01,अग अग नेज़े़ दिज़त है,matched_token=ज़,clips/269383_seg8_filled_pause_de0b021f.wav
+91223,269383,hi,filled_pause,201.56,203.86,तो नहीं diagrams के कि अंगा ब्रॉश की कर ते मतने सानी कर से ठ्रमosion diy,matched_token=अं,clips/269383_seg17_filled_pause_d3db684c.wav
+91223,269383,hi,filled_pause,243.78,258.18,मेरी मम्मी वही दोट हो हम लोगो को दिलवाए थे और क्या हूँए कि वो हम लोगो जब अचा वो आई आई आपे गर पे लेके हम लोगे एक दिन खेले फिर उसको मम्मी उठाके रगते रगते रगते बोले कि जब अगली स्याल आएगा तब खेलना ,matched_token=हूँ,clips/269383_seg25_filled_pause_0be6671a.wav
+91223,269383,hi,filled_pause,401.73,429.41,कुछ भी न मने ऎए आपआब आते है मैं हम और हम तोख अओ kullan किसुत अहिरति लगना हो ,matched_token=अह,clips/269383_seg27_filled_pause_999e8cc1.wav
+91223,269383,hi,prolongation,401.73,429.41,कुछ भी न मने ऎए आपआब आते है मैं हम और हम तोख अओ kullan किसुत अहिरति लगना हो ,matched_token=अह,clips/269383_seg27_prolongation_dc1301ed.wav
+91223,269383,hi,hesitation_pause,90.15,127.0,,"gap_label=true_silence_hesitation, rms=0.0077, flatness=0.2013",gap_clips/269383_gap_true_silence_hesitation_0a9d2265.wav
+216926,240994,hi,filled_pause,0.0,30.2,तूर से लेके आए रहता है तो फिर उसका कंपलन तो नहीं जाके गिज़े जैसे मान लिज़े हम कही त्रेवल में जार हैं बीच में कही खरीद लिए फिर चले गए तो वो सोप पे न पहुचेंगे ना सिकाएत करेंगे लेकिन होता है कि हम जाए भी,matched_token=ज़,clips/240994_seg0_filled_pause_8b7ce1ba.wav
+216926,240994,hi,filled_pause,41.8,46.2,लेकिन उसके अंदर वो भी नहीं बड़ा था उसे भी पता नहीं है कि वो खराब है कि क्या हैं ,matched_token=अं,clips/240994_seg3_filled_pause_57fcc5b5.wav
+216926,240994,hi,filled_pause,337.5,343.9,अगर वो तुडा हस के थुडा अच्छे से पेसिंट रखके और उज़्चा से काम होके बोल देना ,matched_token=ज़,clips/240994_seg13_filled_pause_7259ead2.wav
+216926,240994,hi,filled_pause,445.07,468.34,अँ आपका वाज हमें नहीं आरा है चले ये आप फिर हम ,matched_token=अँ,clips/240994_seg23_filled_pause_6eafc452.wav
+216926,240994,hi,hesitation_pause,57.0,205.48,,"gap_label=breath_hesitation, rms=0.0149, flatness=0.4730",gap_clips/240994_gap_breath_hesitation_5fdb8afd.wav
+216926,240994,hi,hesitation_pause,217.48,299.26,,"gap_label=breath_hesitation, rms=0.0126, flatness=0.3774",gap_clips/240994_gap_breath_hesitation_c9c9536e.wav
+213479,243702,hi,filled_pause,0.1,82.3,ज़ी जी जी जी जी नदाँ मेरा वानने है कि मेरा वानने है सबसे पहले तो ये कएक एक भर जो सबसे पहले आपने बताए है कि अगर हम एक दुलखानदार के तोर पे तेक हैं ,matched_token=ज़,clips/243702_seg0_filled_pause_b5804ece.wav
+213479,243702,hi,filled_pause,241.6,248.52,आहतिगा्याल से यह सब यह ज़ाद होई सब है है के किपार हम अगर कुश समान खरीथ के लेगिग है,matched_token=ज़,clips/243702_seg11_filled_pause_9ee2def1.wav
+213479,243702,hi,filled_pause,241.6,248.52,आहतिगा्याल से यह सब यह ज़ाद होई सब है है के किपार हम अगर कुश समान खरीथ के लेगिग है,matched_token=आह,clips/243702_seg11_filled_pause_5f696ef5.wav
+213479,243702,hi,repetition,324.24,376.8,वहा हां बल को लिए तो वो बाते बूरी बातो को अच्छतरी के से लिए बना रागा.,matched_token=हा हा,clips/243702_seg16_repetition_98c9e725.wav
+213479,243702,hi,hesitation_pause,163.02,179.06,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.5972",gap_clips/243702_gap_true_silence_hesitation_2f5d26aa.wav
+213479,243702,hi,hesitation_pause,414.86,416.86,,"gap_label=true_silence_hesitation, rms=0.0011, flatness=0.7512",gap_clips/243702_gap_true_silence_hesitation_7f389371.wav
+219813,537776,hi,filled_pause,310.3,312.7,लेकन जस ज़़ से हम बड़गे वे,matched_token=ज़,clips/537776_seg45_filled_pause_4d9e21d0.wav
+219813,537776,hi,filled_pause,400.22,408.62,जे से हम जभे जोley अपको सब सापरी सीना में आपको यह ज़ा ज़ा च्छनेंगे,matched_token=ज़,clips/537776_seg57_filled_pause_5daab5d3.wav
+219813,537776,hi,filled_pause,415.42,417.82,ज़ैसे हम जबे,matched_token=ज़,clips/537776_seg59_filled_pause_c63b8e1a.wav
+219813,537776,hi,filled_pause,430.92,437.76,उम्त्रेंको ओ़ सलकेंगें दुऍगें कोंगर ,matched_token=उम्,clips/537776_seg64_filled_pause_055f3be6.wav
+219813,537776,hi,filled_pause,437.36,444.64,उतनन्रा जाथा खमाना नई पड़ेगा और ओबी एक तके से उम्सपक जाथा थी सकगेंगेmiş ,matched_token=उम्,clips/537776_seg65_filled_pause_dbe7ed7e.wav
+219813,537776,hi,filled_pause,450.92,529.26,अगर परिवार मुट्टिवेट नाईं करेगा तो कोई भी वेगती उतनाज़ा दब पर्याच नाईं करेगा वैब भीच में आपने लक्से को सुथ सतते लेकिन एक परिवार्य रहे होता है जो उसको समें से में पर मुटिवेट करते है उंकी कम्यो को बताता,matched_token=ज़,clips/537776_seg68_filled_pause_ec08cc4d.wav
+219813,537776,hi,hesitation_pause,410.42,415.62,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.7603",gap_clips/537776_gap_true_silence_hesitation_019a8c9f.wav
+106641,537983,hi,filled_pause,205.33,208.73,ही उप्ता हूँ औज्सा ही तो जाता हूँ ,matched_token=हूँ,clips/537983_seg15_filled_pause_abdffbe9.wav
+106641,537983,hi,hesitation_pause,533.43,534.43,,"gap_label=breath_hesitation, rms=0.0152, flatness=0.2613",gap_clips/537983_gap_breath_hesitation_480e0ec2.wav
+106641,537983,hi,hesitation_pause,624.21,625.21,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/537983_gap_true_silence_hesitation_68e9381c.wav
+224820,630221,hi,filled_pause,378.76,406.3,अभी डिक्तखे है हम्लों क्या कीगे है कि यहें ,matched_token=हम्,clips/630221_seg0_filled_pause_e4f66a73.wav
+224820,630221,hi,filled_pause,543.19,544.73,इअ अज क्यो कािषक ,matched_token=अ अ,clips/630221_seg14_filled_pause_316e506c.wav
+295513,630926,hi,filled_pause,138.24,170.59,या आार वाल बोल्री लिए पार मारकेट से यो सी थे प्लास्टिक वाले प्लुवर रहता है आु इसको अस में रखके देक्रेशन गर के गर में रग देते लाएकगे डाइनिम तेबल पे या कोई भी प्रिज़ बे रखके थोडे लोग थोडे लोग उगु शिक यत,matched_token=ज़,clips/630926_seg26_filled_pause_ff965221.wav
+295513,630926,hi,filled_pause,351.23,358.43,थोड़ा वीट्रोस वगे़ा देखके सबसीक ती ज़ी बनाना कैसे बनाते हैं करके,matched_token=ज़,clips/630926_seg45_filled_pause_486854c5.wav
+295513,630926,hi,filled_pause,358.03,366.72,ज़े गरक्फुल,matched_token=ज़,clips/630926_seg46_filled_pause_bb85a2f6.wav
+295513,630926,hi,hesitation_pause,16.02,22.32,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.7222",gap_clips/630926_gap_true_silence_hesitation_88a76b91.wav
+295513,630926,hi,hesitation_pause,345.77,348.43,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.7997",gap_clips/630926_gap_true_silence_hesitation_b4888e25.wav
+295513,630926,hi,hesitation_pause,396.64,502.58,,"gap_label=true_silence_hesitation, rms=0.0040, flatness=0.6672",gap_clips/630926_gap_true_silence_hesitation_71783ec0.wav
+331421,583552,hi,filled_pause,9.84,14.1,अहर लग लग म मागलोग लग लोग..,matched_token=अह,clips/583552_seg2_filled_pause_4f14d778.wav
+331421,583552,hi,prolongation,9.84,14.1,अहर लग लग म मागलोग लग लोग..,matched_token=अह,clips/583552_seg2_prolongation_695052a0.wav
+331421,583552,hi,filled_pause,147.9,150.22,असा में अंदेस तो फील होताता,matched_token=अं,clips/583552_seg35_filled_pause_5bc513e6.wav
+331421,583552,hi,filled_pause,166.66,171.18,बाई ज़सा कि मेंने बतायार मुझे गाय के बच्छे बोछ अच्छ अच्टा लगते है,matched_token=ज़,clips/583552_seg39_filled_pause_514eb76a.wav
+331421,583552,hi,filled_pause,392.92,396.32,बडी से बडी संख्या में गो साला है खुली हूँई है,matched_token=हूँ,clips/583552_seg49_filled_pause_1a51f3c3.wav
+331421,583552,hi,filled_pause,439.08,442.4,तुजाएर ती बाते माहन जैगेटू ज़रूर होगी,matched_token=ज़,clips/583552_seg57_filled_pause_35706180.wav
+331421,583552,hi,filled_pause,519.96,544.53,अवर नित यह अब भ़ना यह कब आँँज ज़ारीया बडलेगा यह सरकारे बडलेगी सोच बडलेगी ,matched_token=ज़,clips/583552_seg67_filled_pause_f3bfa792.wav
+331421,583552,hi,hesitation_pause,73.66,74.38,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.7794",gap_clips/583552_gap_true_silence_hesitation_e63e33bf.wav
+331421,583552,hi,hesitation_pause,88.1,89.1,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8670",gap_clips/583552_gap_true_silence_hesitation_69b23fef.wav
+331421,583552,hi,hesitation_pause,102.94,103.34,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7324",gap_clips/583552_gap_true_silence_hesitation_3059e2c4.wav
+331421,583552,hi,hesitation_pause,170.98,340.12,,"gap_label=breath_hesitation, rms=0.0120, flatness=0.8022",gap_clips/583552_gap_breath_hesitation_d996ebec.wav
+331421,583552,hi,hesitation_pause,716.44,717.44,,"gap_label=breath_hesitation, rms=0.0128, flatness=0.5421",gap_clips/583552_gap_breath_hesitation_3adb15a4.wav
+331421,583552,hi,hesitation_pause,731.44,736.02,,"gap_label=true_silence_hesitation, rms=0.0013, flatness=0.7986",gap_clips/583552_gap_true_silence_hesitation_d76e351e.wav
+208422,584003,hi,filled_pause,53.62,77.22,तो यसकिल जेसे में तो मैं जेसे इसकुलिन में ता जब मैं अफ टाई में डिकल पेजाता था वो मैं गर्जन कर्जन की ती तो वां से अंट्रेस्ट मैं पेदावा.,matched_token=अं,clips/584003_seg2_filled_pause_71591668.wav
+208422,584003,hi,filled_pause,85.82,92.22,तो मैं आजक बादा लेता मैं भी तेडीगाड लेता हूँ.,matched_token=हूँ,clips/584003_seg4_filled_pause_cceacbf3.wav
+208422,584003,hi,filled_pause,126.75,132.15,ंजोर से बूलेंगे में ज़िकान आपके वाछ सुनने की लिटेटर थ्रठ रहें.,matched_token=ज़,clips/584003_seg6_filled_pause_933bce10.wav
+208422,584003,hi,filled_pause,279.11,282.51,तो उनकी तरफ सब ज़व एस आप रिस्पोंस आता है ना ,matched_token=ज़,clips/584003_seg12_filled_pause_aa08ec57.wav
+208422,584003,hi,filled_pause,403.7,407.1,याज़ा जो छलक श्बतषी है ,matched_token=ज़,clips/584003_seg24_filled_pause_90f4dbfb.wav
+208422,584003,hi,filled_pause,411.7,414.1,तो ठुच ज़े है ,matched_token=ज़,clips/584003_seg27_filled_pause_acf82e2e.wav
+208422,584003,hi,filled_pause,447.42,450.7,किंकि जेसा आंदेकते है वईसा बना जाथा है ,matched_token=आं,clips/584003_seg37_filled_pause_7d9e0a67.wav
+208422,584003,hi,filled_pause,450.3,459.42,फुर वो जुकान चोरी फुर फुर में को वंकोई करज़ं ता वो मूबैल की जूकान थी वुसके ,matched_token=ज़,clips/584003_seg38_filled_pause_ac391aca.wav
+208422,584003,hi,filled_pause,519.02,549.42,एक भी पहिता हूँ कफवाथ सब ढ़़ता प्वाई आप योंथते मेरी साथ न अगे आप की युज़़् तुदर है पहिझा ढषिक न बासे चानध परिसने अगर लिए थाए करेर लिए बभाटिया रहा इप दर साथ अवाग दाप तेगे शादे तुदर आप मेरी लि,matched_token=हूँ,clips/584003_seg39_filled_pause_6abb02ee.wav
+208422,584003,hi,filled_pause,609.74,665.04,अगर ज़िए ब्ल्क ज़ेजा अगर ज़ेग मैं बी अपने करेर की बाट करूं अगर ज़ेग कैंपे सुझ करना चाथ अपनी जोभ यह फर खएं और ज़ना चात और मैं भी सब सब सब रहे लें तो ,matched_token=ज़,clips/584003_seg44_filled_pause_7e92efbd.wav
+208422,584003,hi,filled_pause,708.54,713.78,बज़ों सब ती नाजार के ज़ाडा मिल लिया पर क्या पता तो ती नाजार पाद वो जो गो भी नागे ,matched_token=ज़,clips/584003_seg53_filled_pause_408b2b69.wav
+208422,584003,hi,filled_pause,797.26,805.82,और वेशे मेंटा मान आई एजुकेशन फिल्ड में स्व्टी सबतर ज़ादा्व जो थी है एजुकेशन फिल्ड में ही होती है.,matched_token=ज़,clips/584003_seg56_filled_pause_fd116fe4.wav
+208422,584003,hi,filled_pause,806.36,818.66,अगर ज़ाई एग यगी आगर ज़े ऐंगेज़़ा यगी आगर खाएट वेशे खाछदा एगाट में देकतें ,matched_token=ज़,clips/584003_seg57_filled_pause_8a9773e7.wav
+208422,584003,hi,hesitation_pause,77.02,78.02,,"gap_label=true_silence_hesitation, rms=0.0034, flatness=0.6000",gap_clips/584003_gap_true_silence_hesitation_e2be64bd.wav
+208422,584003,hi,hesitation_pause,92.02,124.95,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.6559",gap_clips/584003_gap_true_silence_hesitation_2fc03714.wav
+208422,584003,hi,hesitation_pause,186.02,272.31,,"gap_label=breath_hesitation, rms=0.0114, flatness=0.4840",gap_clips/584003_gap_breath_hesitation_461712a0.wav
+208422,584003,hi,hesitation_pause,558.39,560.39,,"gap_label=breath_hesitation, rms=0.0111, flatness=0.4184",gap_clips/584003_gap_breath_hesitation_1ebcd368.wav
+256866,583991,hi,filled_pause,0.0,2.34,यह वसे द़ाई में बी चोड़ंत ही हूँ,matched_token=हूँ,clips/583991_seg0_filled_pause_a5ac925b.wav
+256866,583991,hi,filled_pause,1.94,8.02,अंजी,matched_token=अं,clips/583991_seg1_filled_pause_317f7cc9.wav
+256866,583991,hi,filled_pause,9.62,12.02,अंजी,matched_token=अं,clips/583991_seg3_filled_pause_5491e9f2.wav
+256866,583991,hi,filled_pause,45.53,94.81,तोपिक यह यह कि प्रारम भी कानुग अपने कब यह सोचा कि आपको मेटिकल लाईग में जाना है अंजी नहीं बहुत बडया ,matched_token=अं,clips/583991_seg12_filled_pause_1f373ceb.wav
+256866,583991,hi,filled_pause,102.41,105.81,उमको गब आखे अच्छी समझ मैं आपनी आपनी आती ती तो मैं तीट्चर भी मुजे अज़े सभाशी देते ठी ,matched_token=ज़,clips/583991_seg14_filled_pause_ece72491.wav
+256866,583991,hi,filled_pause,234.98,317.96,तुकि मैंने मेरे ताइम में भी मैंने कई याई सिटुशन्स की हैं मेरे टीचर्स भी काफी अच्छते है जिनों में बुत काम फीष में पड़ाया है तु मैं उनसे बुत अंसपार होती हूँ कि मैं भी अपने जीवन में उनकितरा करना चाहूँँँँ,matched_token=अं,clips/583991_seg17_filled_pause_bdf30dfc.wav
+256866,583991,hi,filled_pause,234.98,317.96,तुकि मैंने मेरे ताइम में भी मैंने कई याई सिटुशन्स की हैं मेरे टीचर्स भी काफी अच्छते है जिनों में बुत काम फीष में पड़ाया है तु मैं उनसे बुत अंसपार होती हूँ कि मैं भी अपने जीवन में उनकितरा करना चाहूँँँँ,matched_token=हूँ,clips/583991_seg17_filled_pause_037e90d8.wav
+256866,583991,hi,filled_pause,317.56,342.76,मी आंकी भी स्या शुथके ड़ो में पने दीही किसे आझी को फुन देदु off of the curve佰ुबावां इस्थ from do some of the ر heartbeat and let sit अँऎँँँँँँँँँँँँँँँँुँँँँँँँँँँुँँ,matched_token=अँ,clips/583991_seg18_filled_pause_d3eae63a.wav
+256866,583991,hi,filled_pause,317.56,342.76,मी आंकी भी स्या शुथके ड़ो में पने दीही किसे आझी को फुन देदु off of the curve佰ुबावां इस्थ from do some of the ر heartbeat and let sit अँऎँँँँँँँँँँँँँँँँुँँँँँँँँँँुँँ,matched_token=आं,clips/583991_seg18_filled_pause_1dafba74.wav
+256866,583991,hi,filled_pause,384.36,388.0,अंगा तो मैं नोक्री का उतना देखती नहीं ,matched_token=अं,clips/583991_seg22_filled_pause_133e08de.wav
+256866,583991,hi,filled_pause,422.59,557.28,का मैं देखती हूँ तो फिल्हाल पार्ट्टाईव के अकोंडिं को पहले फिर ये जेग करती हूँ की कि कि टना डईम मुझे डईना पडईगा,matched_token=हूँ,clips/583991_seg24_filled_pause_a32510ff.wav
+256866,583991,hi,filled_pause,727.45,730.99,अजा आप लराइस दागा में सुझ़ सोगती में जाए हूँ में वहींपे काम कर सकती हों,matched_token=हूँ,clips/583991_seg39_filled_pause_6e67623a.wav
+256866,583991,hi,filled_pause,730.59,735.49,लेगं कल को अगर में अफलाई क्या हैं अफिस में या किसी स्कुल में देक हूँँँँँँँG,matched_token=हूँ,clips/583991_seg40_filled_pause_6a3cd343.wav
+256866,583991,hi,filled_pause,992.13,1004.94,अगर म्रको ज़िज करना हुगा तो मैं कमपुटर की फिल मे भी आराम से चिच कर सकती हूँ,matched_token=ज़,clips/583991_seg81_filled_pause_3f6f426b.wav
+256866,583991,hi,filled_pause,992.13,1004.94,अगर म्रको ज़िज करना हुगा तो मैं कमपुटर की फिल मे भी आराम से चिच कर सकती हूँ,matched_token=हूँ,clips/583991_seg81_filled_pause_47cac7e9.wav
+256866,583991,hi,filled_pause,1004.54,1010.24,शिकातने हैं का हूई यह यह सिकाते हैं एक पही यह उस टैम उतना अंटरस मेरा बना नहीं,matched_token=अं,clips/583991_seg82_filled_pause_91c17358.wav
+256866,583991,hi,hesitation_pause,114.61,235.18,,"gap_label=true_silence_hesitation, rms=0.0075, flatness=0.3161",gap_clips/583991_gap_true_silence_hesitation_b5a0380f.wav
+256866,583991,hi,hesitation_pause,559.82,560.74,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.4796",gap_clips/583991_gap_true_silence_hesitation_5a7ba6c2.wav
+256866,583991,hi,hesitation_pause,564.68,565.24,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.2260",gap_clips/583991_gap_true_silence_hesitation_422036f6.wav
+256866,583991,hi,hesitation_pause,643.11,644.11,,"gap_label=breath_hesitation, rms=0.0163, flatness=0.0971",gap_clips/583991_gap_breath_hesitation_34a40a00.wav
+256866,583991,hi,hesitation_pause,651.49,654.16,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.8636",gap_clips/583991_gap_true_silence_hesitation_dca53be3.wav
+256866,583991,hi,hesitation_pause,654.66,678.64,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.8003",gap_clips/583991_gap_true_silence_hesitation_9a80ebf5.wav
+256866,583991,hi,hesitation_pause,712.88,726.05,,"gap_label=true_silence_hesitation, rms=0.0083, flatness=0.6258",gap_clips/583991_gap_true_silence_hesitation_ade7848c.wav
+256866,583991,hi,hesitation_pause,808.09,808.81,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.2580",gap_clips/583991_gap_true_silence_hesitation_3aeff7f8.wav
+256866,583991,hi,hesitation_pause,1039.12,1039.54,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.4879",gap_clips/583991_gap_true_silence_hesitation_e1ee7432.wav
+294324,978393,hi,filled_pause,636.22,639.86,अंदर आंदर जाते गए जाते गए पहार बाड़ है आदिया उसके,matched_token=अं,clips/978393_seg39_filled_pause_45ee4da1.wav
+294324,978393,hi,filled_pause,636.22,639.86,अंदर आंदर जाते गए जाते गए पहार बाड़ है आदिया उसके,matched_token=आं,clips/978393_seg39_filled_pause_6aaf4750.wav
+294324,978393,hi,filled_pause,647.06,679.9,तो राद को लों कैसे भी आगोग जलाया तो आज़े दूमा अपर रोसनी होती एक जर यह लोगो ने उनको खोजा तो उस में से चार में से एक दोस ताना उसका एकसे अद राथ यह पैर मतलप तूड यह था है यह फ्रेक्चर होगया था तो उसके चकर म,matched_token=ज़,clips/978393_seg42_filled_pause_d430d195.wav
+294324,978393,hi,filled_pause,742.56,819.74,अप पर कोल ज़ा रह से खाएगे. अप भोथ पुच फुरा लग उछ गाएं क्या ,matched_token=ज़,clips/978393_seg55_filled_pause_85b56431.wav
+294324,978393,hi,filled_pause,883.33,888.73,अब नुव ज़ाते पूरफ किर नूव ज़ातां जे तयाग़ ने बाटना इन पूरोगे जे गाते है ,matched_token=ज़,clips/978393_seg56_filled_pause_08141534.wav
+294324,978393,hi,hesitation_pause,1103.27,1103.91,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5275",gap_clips/978393_gap_true_silence_hesitation_108afdd0.wav
+294324,978393,hi,hesitation_pause,1107.75,1109.68,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.5763",gap_clips/978393_gap_true_silence_hesitation_5064c69d.wav
+294324,978393,hi,hesitation_pause,1111.6,1114.68,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.1870",gap_clips/978393_gap_true_silence_hesitation_6943f81a.wav
+336911,978484,hi,filled_pause,107.52,113.92,लेकि जोजो है वो कापी खास है जिसे अमारे आंपर शोटी मोटी जगा ये जिनका गर में नाम लुतु,matched_token=आं,clips/978484_seg6_filled_pause_2f1ecc1d.wav
+336911,978484,hi,filled_pause,113.52,145.58,अगर में नाम लुतु जिसे अगर में में सिटी के अंदर की बात करूतु मापे जिसे एक मेहल वाडा है वाँपे जिसे जो पुराने लिए जो राजा माराजां का चाए वो से लिए से इस्ट्रक्चर है फिला लब उसो काटक कोलोनिया वना दी है बुत,matched_token=अं,clips/978484_seg7_filled_pause_d2b03ac1.wav
+336911,978484,hi,repetition,343.66,412.01,हा हा भिलकु भिलको सब ,matched_token=हा हा,clips/978484_seg19_repetition_56cdbf05.wav
+336911,978484,hi,filled_pause,425.61,429.01,अपको का पता ज़ासे जो मागो गिर मादेर बतर ,matched_token=ज़,clips/978484_seg25_filled_pause_13a2ce3a.wav
+336911,978484,hi,filled_pause,769.72,776.12,तो वहाज़ जब जाते ना तो वहाए एक जो रीके सो एक प्लें जगा एक तरीगे चोटे चोटे पार्डी है,matched_token=ज़,clips/978484_seg47_filled_pause_a1b09a58.wav
+336911,978484,hi,filled_pause,1008.82,1017.02,वेख्ल है किला है जिस मप्तुद वोग्ला अंका खेला तेरा केल� Richtungटर चोडा है,matched_token=अं,clips/978484_seg52_filled_pause_ae3a70c2.wav
+32008,629868,hi,hesitation_pause,235.68,328.18,,"gap_label=breath_hesitation, rms=0.0125, flatness=0.7568",gap_clips/629868_gap_breath_hesitation_7b594a7c.wav
+337446,629862,hi,filled_pause,141.26,145.58,ज़से कि बच्च्च्ठन में बात लग ता किसे किसेके एक पस फूं नेथा ,matched_token=ज़,clips/629862_seg5_filled_pause_c6af3b86.wav
+337446,629862,hi,hesitation_pause,140.92,141.46,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8288",gap_clips/629862_gap_true_silence_hesitation_5f5d760c.wav
+337446,629862,hi,hesitation_pause,368.41,369.41,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.5076",gap_clips/629862_gap_true_silence_hesitation_38e43f03.wav
+337446,629862,hi,hesitation_pause,373.41,374.41,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7484",gap_clips/629862_gap_true_silence_hesitation_912312f3.wav
+337446,629862,hi,hesitation_pause,375.41,376.41,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8819",gap_clips/629862_gap_true_silence_hesitation_a63c2b8f.wav
+100370,443952,hi,filled_pause,586.07,628.57,और ज़ से बनोखे काने पीने कान उबहु कन लोभ तर वी अव ब पीने काने पीने का ज़ेज़ नोबहु कन लाग ,matched_token=ज़,clips/443952_seg4_filled_pause_648dd9e1.wav
+138962,444282,hi,filled_pause,471.46,475.86,तो आप ज़े से बड़ कें गए नुगे तो फिर आपने काई स्टे की आअगा,matched_token=ज़,clips/444282_seg9_filled_pause_52a0c81f.wav
+138962,444282,hi,filled_pause,475.46,503.17,तो अपने बुसिक ख़री रुके है ना तो हम को क्या सस्ता और क्या मेंगा उस्से कोई वो ने लेकिन आप गयें गूम ने तो आपको ये देखना हो गना कवा अप कहां रुके हूंगे आंबता एगी है,matched_token=आं,clips/444282_seg10_filled_pause_dd8b9f17.wav
+102673,302503,hi,hesitation_pause,245.07,378.02,,"gap_label=breath_hesitation, rms=0.0117, flatness=0.5411",gap_clips/302503_gap_breath_hesitation_a4d8732c.wav
+94944,645534,hi,filled_pause,63.33,76.21,जी जी विसी लगा लोग रोस कर ना मिलने की बजज़ यह लेए,matched_token=ज़,clips/645534_seg4_filled_pause_a699a153.wav
+94944,645534,hi,filled_pause,118.61,125.01,तो वो अक्तिवटीस भी ना देकर प्रक्तिकल चीज़ो पर दें कि उनको गुर कुर सीखाएं,matched_token=ज़,clips/645534_seg5_filled_pause_852c47ca.wav
+94944,645534,hi,filled_pause,124.61,128.01,बी ख्राफ्त ख्राफ्त पी ज़ाद दियान ने बच्छोगा,matched_token=ज़,clips/645534_seg6_filled_pause_c0281026.wav
+94944,645534,hi,filled_pause,401.0,414.68,तो बासा पे ज़रोर द्यान देना चाही है कि ये नाव के किसी का तालेंट बासा की बजासे दबजाए हंजी.,matched_token=ज़,clips/645534_seg33_filled_pause_d2d50ac0.wav
+94944,645534,hi,hesitation_pause,43.57,45.79,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2201",gap_clips/645534_gap_true_silence_hesitation_b6c1ab39.wav
+94944,645534,hi,hesitation_pause,59.23,63.53,,"gap_label=true_silence_hesitation, rms=0.0039, flatness=0.1537",gap_clips/645534_gap_true_silence_hesitation_0ce486dc.wav
+94944,645534,hi,hesitation_pause,320.3,321.0,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3137",gap_clips/645534_gap_true_silence_hesitation_e5ce6b67.wav
+94944,645534,hi,hesitation_pause,333.32,340.09,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2852",gap_clips/645534_gap_true_silence_hesitation_cef7cf27.wav
+337801,644742,hi,filled_pause,36.02,49.42,यह से की आँ आजका जो शिख्षा का हमारा हो गया हमारा करी कुलम है हमारे हरस्कौलस में हमारे कुलेजेस में वो किताप वो पर ज़ादा दियाशारा किता भी ग्यान कर.,matched_token=ज़,clips/644742_seg0_filled_pause_c1d722ba.wav
+337801,644742,hi,filled_pause,58.02,62.42,तो पेला एक शिक्षा का चेट्रा है यान इस में परज़ वर्तन हो ना चाही ,matched_token=ज़,clips/644742_seg3_filled_pause_b7b09f13.wav
+337801,644742,hi,filled_pause,199.85,292.39,जेसे आचकल आप देखे की चोटे-चोटे बच्चे भी सोशन मेड्या युज कर रहे है इस्टाग्राम फेज्बुक तो वो भी उनको गलत दीशा में उनको लेजा रहे है दुसरा एदी में बात कर हूँ तो रोजगार रोजगार का जो मुक्के कारने जी जी म,matched_token=हूँ,clips/644742_seg9_filled_pause_c1a448e6.wav
+213009,330457,hi,filled_pause,32.57,37.93,यहां इसी पे आम काम करतें तो जब मेरी ज़ोब लग ग़ाई दी ,matched_token=ज़,clips/330457_seg0_filled_pause_d2e8bfc5.wav
+213009,330457,hi,filled_pause,80.7,84.1,कि आसे से ज़ोब लगरी है अंट्रीवी क्रैक हो गया है ,matched_token=अं,clips/330457_seg4_filled_pause_01cce75a.wav
+213009,330457,hi,filled_pause,80.7,84.1,कि आसे से ज़ोब लगरी है अंट्रीवी क्रैक हो गया है ,matched_token=ज़,clips/330457_seg4_filled_pause_7239578a.wav
+213009,330457,hi,filled_pause,83.7,89.1,सब कुछ तो फिर करी ज़ोब तो उसके बाद ,matched_token=ज़,clips/330457_seg5_filled_pause_111d3d1a.wav
+213009,330457,hi,filled_pause,274.65,280.05,तो अच्छली क्या वाता जब उन्नोने अंट्र भी लिया था तो नोने का कि हम पहले ट्रेनिंग वगारा दिंगे,matched_token=अं,clips/330457_seg24_filled_pause_102d34de.wav
+213009,330457,hi,filled_pause,633.5,639.06,ज़ो देरे हैं ज़े सब ने 2 प्लास 2 दिया तो फोरी करना होगर बार वर तो,matched_token=ज़,clips/330457_seg35_filled_pause_f807b62f.wav
+213009,330457,hi,filled_pause,640.38,645.54,इस लेए भी आभी मरड़ ताई में इनिशल ताईम तो बहुत कुछ कर सकतो हैं अज़ा हैं ,matched_token=ज़,clips/330457_seg36_filled_pause_2e4ee1ab.wav
+213009,330457,hi,filled_pause,804.69,809.36,जी जी हाँ मैं गरता हूँ,matched_token=हूँ,clips/330457_seg44_filled_pause_07c0279b.wav
+213009,330457,hi,filled_pause,833.96,845.36,अपनी अपने अच्छे सदर सेर खरोगे कि तुम ये करोग इसके बात तुम एक करोगे तो इपट्दम एदया देवानटेज़ ,matched_token=ज़,clips/330457_seg50_filled_pause_baea2ea1.wav
+213009,330457,hi,hesitation_pause,645.34,646.18,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.1847",gap_clips/330457_gap_true_silence_hesitation_48a84817.wav
+208013,319431,hi,filled_pause,127.18,131.34,लेका भी खड़क हहां जी गार च्फाछ.,matched_token=हह,clips/319431_seg4_filled_pause_3a388f59.wav
+208013,319431,hi,filled_pause,202.3,205.7,तो उसके बाद मुझे अद्विट होना पड़ा था हूँ ,matched_token=हूँ,clips/319431_seg8_filled_pause_0e3c8dea.wav
+208013,319431,hi,repetition,228.93,236.12,हा हा जी हा जी नहीं नहीं नहीं यो ,matched_token=हा हा,clips/319431_seg13_repetition_e231e84c.wav
+208013,319431,hi,filled_pause,235.72,239.12,मतलफ उ उनके आखूं के साम नहीं हूँ आता नहीं हूँ ,matched_token=उ उ,clips/319431_seg14_filled_pause_a8ebd81e.wav
+208013,319431,hi,filled_pause,235.72,239.12,मतलफ उ उनके आखूं के साम नहीं हूँ आता नहीं हूँ ,matched_token=हूँ,clips/319431_seg14_filled_pause_4c978046.wav
+208013,319431,hi,repetition,238.72,292.62,इसली है हा जी अचा जी हा हा हा ,matched_token=हा हा,clips/319431_seg15_repetition_f10a19b7.wav
+208013,319431,hi,repetition,569.19,629.26,जी जी जी जी जी जी नहीं का,matched_token=जी जी जी जी जी जी,clips/319431_seg22_repetition_c2ba0996.wav
+208013,319431,hi,filled_pause,739.34,741.74,आँ नहीं मैं जच्नु जस्नु ज़से,matched_token=ज़,clips/319431_seg42_filled_pause_53b3aaa3.wav
+208013,319431,hi,filled_pause,741.34,743.74,टग्छ बूदी जीट ज़से,matched_token=ज़,clips/319431_seg43_filled_pause_25c853b1.wav
+208013,319431,hi,filled_pause,749.34,755.74,तरीट देती हूँ आस्पास मेरी खाबली के मेंबस को जैसा कुछ भी अच्छा सा खिला दिया पिला दिया,matched_token=हूँ,clips/319431_seg47_filled_pause_bc23489f.wav
+208013,319431,hi,filled_pause,755.34,759.74,या गर पे कुछ अच्छा से बड़ा लिया आसा जच्ना मनादी हूँ मैं,matched_token=हूँ,clips/319431_seg48_filled_pause_f238ea04.wav
+208013,319431,hi,filled_pause,892.26,903.4,बाहम पे उंके सात यह एसा नहीं होता था तो जब जा कर मुझे पता सला की यह सब सकुल्स पा यह यह वोता है यह कुस ज़ादा ही प्रशर देरे हैं जी,matched_token=ज़,clips/319431_seg61_filled_pause_de952498.wav
+208013,319431,hi,filled_pause,1017.48,1019.88,मैं अभी गर पी हूँ,matched_token=हूँ,clips/319431_seg90_filled_pause_6d3ae82f.wav
+208013,319431,hi,filled_pause,1019.48,1021.88,बिसनेस का सोच री हूँ,matched_token=हूँ,clips/319431_seg91_filled_pause_b57653d5.wav
+208013,319431,hi,hesitation_pause,205.5,208.13,,"gap_label=true_silence_hesitation, rms=0.0043, flatness=0.3264",gap_clips/319431_gap_true_silence_hesitation_cdbe197b.wav
+208013,319431,hi,hesitation_pause,217.13,218.13,,"gap_label=true_silence_hesitation, rms=0.0039, flatness=0.7312",gap_clips/319431_gap_true_silence_hesitation_597ab079.wav
+108626,979497,hi,filled_pause,59.8,66.2,अपने बरचर के उज़ागरा में अपनी बात को रखेंगे यह आपनी सफाई देंगे गलत भी हैं तो सफाई देंगे,matched_token=ज़,clips/979497_seg0_filled_pause_01bb5017.wav
+108626,979497,hi,filled_pause,876.38,931.1,भी तभ आमन ध्या के जब आप की सग के सइस में देकते हूंगे तो ज़ाए तर आसी किस ज़ोगे 99% सी ज़ाए कि सारइगी लुप से कम्जोर हैं राद्मस्ध्या कभी नकारता कै. कैने बिरे नके मान सी किस यस थीती परवावित हो था भी तबु अ,matched_token=ज़,clips/979497_seg60_filled_pause_8024ec3c.wav
+108626,979497,hi,filled_pause,994.69,1000.85,तो हम अगर किसी कारन से हम गराई से सुच नहीं किसी बात तो हूँ सक्ता है हम में कमजोर है ,matched_token=हूँ,clips/979497_seg62_filled_pause_7afc1c7f.wav
+341466,977253,hi,filled_pause,188.45,194.85,और आपने कहा कि आपका ब्रोय आपने बहुत सारी चीजज़ भी मुच्छे शेर की ,matched_token=ज़,clips/977253_seg2_filled_pause_f64a1dea.wav
+341466,977253,hi,filled_pause,200.45,205.85,और ज़ेसे गी आपनी एक भताया की कभी कुछ जगरा कुछ लिए हो ,matched_token=ज़,clips/977253_seg4_filled_pause_61a21e82.wav
+341466,977253,hi,filled_pause,205.45,211.85,तो फिर में नहीं चाता की चाए में सहीhee की हूँना हू ए नहीं चाता ,matched_token=हूँ,clips/977253_seg5_filled_pause_c762f66c.wav
+341466,977253,hi,filled_pause,215.65,220.45,चीजे को सुल्ट करने में जादा मैं मत्लब लिएप करता हूँ ,matched_token=हूँ,clips/977253_seg7_filled_pause_25619a74.wav
+341466,977253,hi,filled_pause,225.77,255.17,अगर मैं बता हूँ कि इस बारे में कि कब रोई थे तो इग्जक तो मुझे याद नहीं है कि मैं कब रोती हूँ कब नहीं यह से मुझे दियान रहता नहीं है ,matched_token=हूँ,clips/977253_seg9_filled_pause_2125d0ce.wav
+341466,977253,hi,filled_pause,329.77,334.17,लेके नद शेर कर यह मुझे कापी जाए दा अंकमखटिवल हो जाए भी मैं ,matched_token=अं,clips/977253_seg12_filled_pause_ee3a4293.wav
+341466,977253,hi,filled_pause,375.79,406.19,वह तो पर यें क्याना है कि मैरा भी तोड़ाइ स्वड़ी के एक आए की जल्दी मुझे लोगो पे विष्वास नहीं होतागी कि अगर मैं उसे कोई प्रोडलम अगर पतारी हूँ तो उसका बाद में गलत पआधर नहीं उथाए नहीं उपताएगा. मुझे इस तरि,matched_token=हूँ,clips/977253_seg15_filled_pause_ff63e6b0.wav
+341466,977253,hi,filled_pause,473.23,503.63,तो मैं कुछ उस के बारे में नहीं सुझती हूँ इसिले मैं लोगो को इतना इमपोटन्स नहीं देती कि वो मुझे इस तरीक कर तक्लीप कभी पहुट जा सके इसिले मैंने गहराएई से इस सब चीज के बारे में कभी जादा महसुस नहीं लिया है ,matched_token=ज़,clips/977253_seg18_filled_pause_1229de0d.wav
+341466,977253,hi,filled_pause,473.23,503.63,तो मैं कुछ उस के बारे में नहीं सुझती हूँ इसिले मैं लोगो को इतना इमपोटन्स नहीं देती कि वो मुझे इस तरीक कर तक्लीप कभी पहुट जा सके इसिले मैंने गहराएई से इस सब चीज के बारे में कभी जादा महसुस नहीं लिया है ,matched_token=हूँ,clips/977253_seg18_filled_pause_8c63a9fb.wav
+341466,977253,hi,filled_pause,503.23,550.18,कुछ करना चाती हूँ लाइइप में वो नहीं कर पारी और उस में मुझे फेलेर मिलता है तब मुझे काफी जादा तक्लीप में सुझती है तो अभी कुछ समें पहले मैंने एक इक इचाम दिया था अवो किलेर नहीं हूँ तब मुझे काफी जादा उस के,matched_token=हूँ,clips/977253_seg19_filled_pause_0b8d3de9.wav
+341466,977253,hi,filled_pause,666.56,696.96,नहीं बारें बताए की में नेचर है की मैं जल्दी नहीं रोपाती हूँ या फिर मैं किसी को जल्दी कोइ भाश शीर नहीं करती तो मैं मान थी हुँ की एं नेचर अच्छा भी खाच्तें लेकिन वोहाद उत दक्षट बूरा भी खाच्तें इस लिए चिए,matched_token=हूँ,clips/977253_seg20_filled_pause_362c7e6e.wav
+341466,977253,hi,filled_pause,736.2,741.12,ये चीज मैं मानती हूँ की आसा कई बार मेरे साथ भी होगा है,matched_token=हूँ,clips/977253_seg23_filled_pause_069720f1.wav
+341466,977253,hi,filled_pause,935.48,943.88,और उपर से आप एक्सुसाइस बेगरा करते हूँ खाना वेगरा जो भी फुड है वो आप सही मात्रा में लेते हो और सही लेते हो,matched_token=हूँ,clips/977253_seg43_filled_pause_0dcb756b.wav
+341466,977253,hi,filled_pause,952.2,966.44,अगर अपका आप सारीर इ्रूप से ठी जी अज़ी अगर आप सारीर इ्रूप से ञीक है तो चान से जाहे कि आप वांसी कुरूप से भी खोंगे आप 100 percent तो नहीं कर्यचार्यों और भी बहुचारे जीजे है.,matched_token=ज़,clips/977253_seg45_filled_pause_ba5e169c.wav
+341466,977253,hi,hesitation_pause,167.13,180.65,,"gap_label=true_silence_hesitation, rms=0.0020, flatness=0.3899",gap_clips/977253_gap_true_silence_hesitation_6f7582d9.wav
+341466,977253,hi,hesitation_pause,346.75,372.99,,"gap_label=true_silence_hesitation, rms=0.0069, flatness=0.5190",gap_clips/977253_gap_true_silence_hesitation_3b66d406.wav
+341466,977253,hi,hesitation_pause,549.98,666.76,,"gap_label=true_silence_hesitation, rms=0.0089, flatness=0.5399",gap_clips/977253_gap_true_silence_hesitation_317b8b6c.wav
+341466,977253,hi,hesitation_pause,790.28,802.97,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.6632",gap_clips/977253_gap_true_silence_hesitation_3db44b27.wav
+341466,977253,hi,hesitation_pause,803.57,811.14,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.7056",gap_clips/977253_gap_true_silence_hesitation_f34ccaeb.wav
+341466,977253,hi,hesitation_pause,812.18,829.38,,"gap_label=true_silence_hesitation, rms=0.0011, flatness=0.6075",gap_clips/977253_gap_true_silence_hesitation_2bf21756.wav
+341466,977253,hi,hesitation_pause,829.88,843.86,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.7366",gap_clips/977253_gap_true_silence_hesitation_d359ea9e.wav
+341466,977253,hi,hesitation_pause,844.36,844.82,,"gap_label=true_silence_hesitation, rms=0.0064, flatness=0.5263",gap_clips/977253_gap_true_silence_hesitation_e86d6e65.wav
+341466,977253,hi,hesitation_pause,847.44,861.93,,"gap_label=true_silence_hesitation, rms=0.0024, flatness=0.2797",gap_clips/977253_gap_true_silence_hesitation_d596f560.wav
+341466,977253,hi,hesitation_pause,862.41,867.07,,"gap_label=true_silence_hesitation, rms=0.0030, flatness=0.2073",gap_clips/977253_gap_true_silence_hesitation_efb630d1.wav
+341466,977253,hi,hesitation_pause,867.83,876.44,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.6091",gap_clips/977253_gap_true_silence_hesitation_70c9a9f3.wav
+341466,977253,hi,hesitation_pause,899.49,901.72,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.2338",gap_clips/977253_gap_true_silence_hesitation_5cf3e3b8.wav
+32764,238123,hi,filled_pause,61.84,66.24,अबित नहीं ऑई जोब की तलास में हूँ और मुझे मिल भी लिए है.,matched_token=हूँ,clips/238123_seg5_filled_pause_fb3a5ec0.wav
+32764,238123,hi,filled_pause,82.88,88.64,है तो थोड़ा सम्य ज़ुब चोटने कर दोग भी हूँँ,matched_token=ज़,clips/238123_seg11_filled_pause_a1046aec.wav
+32764,238123,hi,filled_pause,82.88,88.64,है तो थोड़ा सम्य ज़ुब चोटने कर दोग भी हूँँ,matched_token=हूँ,clips/238123_seg11_filled_pause_4dc66a5e.wav
+32764,238123,hi,filled_pause,141.24,145.64,कि क्या क्या कैसे दिख्ष्क्रिटीर हूँँँँ और भी ज़से नुकरी चूँन ने के बाद ,matched_token=ज़,clips/238123_seg20_filled_pause_4162e057.wav
+32764,238123,hi,filled_pause,141.24,145.64,कि क्या क्या कैसे दिख्ष्क्रिटीर हूँँँँ और भी ज़से नुकरी चूँन ने के बाद ,matched_token=हूँ,clips/238123_seg20_filled_pause_71684402.wav
+32764,238123,hi,filled_pause,304.97,336.65,तो आद्मी को नुकरी चोडना पड़ता है अवही स्झें सीचुछन मेरे भी साथ रही कि मुझे आगे गुरोत नहीं दिक्रे थी और मुझे उस खाम में कम न लगरा थे तो मुझे नुकरी चोडनी पड़ी है ना थोडी बगत कुस दिन में दिक्कते भी हूँई ,matched_token=हूँ,clips/238123_seg34_filled_pause_e4f201b0.wav
+32764,238123,hi,hesitation_pause,222.25,223.25,,"gap_label=true_silence_hesitation, rms=0.0087, flatness=0.1828",gap_clips/238123_gap_true_silence_hesitation_68dc1ce2.wav
+32764,238123,hi,hesitation_pause,242.04,243.04,,"gap_label=true_silence_hesitation, rms=0.0084, flatness=0.3877",gap_clips/238123_gap_true_silence_hesitation_dfc4e5c3.wav
+32764,238123,hi,hesitation_pause,300.85,301.85,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.4360",gap_clips/238123_gap_true_silence_hesitation_426f113f.wav
+93626,238079,hi,filled_pause,51.79,57.19,तो फिलाल में वो देखरी हूँ उसके उसका प्रपेश्यून गर लिए ,matched_token=हूँ,clips/238079_seg1_filled_pause_47ce916b.wav
+8063,305347,hi,filled_pause,234.03,242.88,अपको श्वाड़ में वाज़ार श्वाड़ बाहार रूम लेगे,matched_token=ज़,clips/305347_seg14_filled_pause_01370111.wav
+8063,305347,hi,filled_pause,565.44,567.84,सब अपने ज़गा कर अए बिख्रा औगराना हो ,matched_token=ज़,clips/305347_seg45_filled_pause_afae5d1c.wav
+8063,305347,hi,filled_pause,823.39,829.79,जो के ज़रूरी भी है अंसान को आपने भी खास के लिये,matched_token=अं,clips/305347_seg74_filled_pause_53adacd5.wav
+8063,305347,hi,filled_pause,823.39,829.79,जो के ज़रूरी भी है अंसान को आपने भी खास के लिये,matched_token=ज़,clips/305347_seg74_filled_pause_d7ad1c14.wav
+8063,305347,hi,hesitation_pause,135.95,154.37,,"gap_label=true_silence_hesitation, rms=0.0025, flatness=0.2609",gap_clips/305347_gap_true_silence_hesitation_ab486918.wav
+8063,305347,hi,hesitation_pause,155.31,157.55,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.2946",gap_clips/305347_gap_true_silence_hesitation_afc129df.wav
+8063,305347,hi,hesitation_pause,507.04,511.5,,"gap_label=true_silence_hesitation, rms=0.0068, flatness=0.1711",gap_clips/305347_gap_true_silence_hesitation_c674ba61.wav
+224349,305308,hi,filled_pause,89.8,92.84,लगा ज़ो ध्यडएं ना उस neural-points-bridges-relations ,matched_token=ज़,clips/305308_seg11_filled_pause_ea8aa95e.wav
+224349,305308,hi,filled_pause,95.04,98.8,कोले ज़र सवाइ बिट्टा है ,matched_token=ज़,clips/305308_seg13_filled_pause_083c18da.wav
+224349,305308,hi,filled_pause,98.4,100.92,कोले ज़र सवाइ कषिल मुनुक़ की आउर आथ Torah uks NC.,matched_token=ज़,clips/305308_seg14_filled_pause_18c2c533.wav
+224349,305308,hi,filled_pause,121.7,139.09,अपना मनाते है अईसा कोई चीज नहीं हूँ आभी भी तक जो मैं आप से सेर करूँ ,matched_token=हूँ,clips/305308_seg16_filled_pause_5df7d6a1.wav
+224349,305308,hi,filled_pause,138.69,151.43,करियर के बाडे में यहां के अभी कुलेज में अभी साईद हूँ ही,matched_token=हूँ,clips/305308_seg17_filled_pause_5aa580b1.wav
+224349,305308,hi,filled_pause,151.03,157.43,तो कुलेज में ही हूँ तो निसि तोर पे अभी पड़ाई ही चन रही है,matched_token=हूँ,clips/305308_seg18_filled_pause_86df4358.wav
+224349,305308,hi,filled_pause,169.84,176.24,वैसे कुछ साईईच से जुरेवे चहतर है उस में मैं करियर बनाना चाता हूँ,matched_token=हूँ,clips/305308_seg20_filled_pause_354a62d0.wav
+224349,305308,hi,filled_pause,378.62,383.12,ये श्पच्ट यह दो गर सगा एक बुर उमने ज़ागादे फैप हैं,matched_token=ज़,clips/305308_seg30_filled_pause_38a6a4f8.wav
+224349,305308,hi,filled_pause,400.58,406.98,कोलेज में अलग बहुत ज़ादा मजा आता है क्यों क्लास में सब बड़े रहते हैं सबी,matched_token=ज़,clips/305308_seg34_filled_pause_7a494712.wav
+224349,305308,hi,filled_pause,418.12,424.68,नहीं मैं तो इंट्रो वर्ट ठाइप का आद्मी हूँ,matched_token=हूँ,clips/305308_seg37_filled_pause_63a8f74f.wav
+224349,305308,hi,filled_pause,424.28,427.68,अकेले रहना मुझे बहुत ज़ादा पशंध है ,matched_token=ज़,clips/305308_seg38_filled_pause_f674e468.wav
+224349,305308,hi,filled_pause,428.28,430.68,तो अंफकॶट बहMart करीवार Partner喔нее नहीं,matched_token=अं,clips/305308_seg39_filled_pause_67033833.wav
+224349,305308,hi,filled_pause,430.28,443.98,ज़ादू rethinkा मैं है ,matched_token=ज़,clips/305308_seg40_filled_pause_60b452ac.wav
+224349,305308,hi,hesitation_pause,519.82,594.39,,"gap_label=true_silence_hesitation, rms=0.0012, flatness=0.1687",gap_clips/305308_gap_true_silence_hesitation_beae2620.wav
+224349,305308,hi,hesitation_pause,717.77,726.77,,"gap_label=true_silence_hesitation, rms=0.0036, flatness=0.1524",gap_clips/305308_gap_true_silence_hesitation_02613235.wav
+294893,489675,hi,filled_pause,3.72,12.5,थिं बो हूँ ता उजिन मेरे को बड़ी टे उजित सब फैंनल उसका फैंनल रीजालता है तु मैंको खॉसी वोत विसि.,matched_token=हूँ,clips/489675_seg0_filled_pause_bbd0d982.wav
+294893,489675,hi,filled_pause,12.86,27.11,जब हमने किसी की मधत करी और वो शक्से रोग यहा तो हम को अंदा से हाँ खॉसी वोत टी है.,matched_token=अं,clips/489675_seg1_filled_pause_0ae56735.wav
+294893,489675,hi,filled_pause,27.49,49.02,हूँ हूँ हूँ हूँ हूँ.,matched_token=हूँ,clips/489675_seg2_filled_pause_c6aa57fd.wav
+294893,489675,hi,prolongation,27.49,49.02,हूँ हूँ हूँ हूँ हूँ.,matched_token=हूँ हूँ हूँ हूँ,clips/489675_seg2_prolongation_1be496c4.wav
+294893,489675,hi,filled_pause,64.46,82.92,जसेर की बगनकी अपन अपनदनी हे सीथ के मुड़़द की मुदद कै जो अपनी अखाड है ळितनी अखाड ए भीभेते को पचे ःी जहुर से ज़ियानी पाफ इसो रुपे तो कोई भी नोरमली का देता वुर्ख से जादा के तो अपनी हे सीथ के बाहा जाथ जाथ,matched_token=ज़,clips/489675_seg6_filled_pause_a1e1d1ec.wav
+294893,489675,hi,filled_pause,151.46,209.25,बहुत सी जगे तो बहुत प्रटार कि शमच्श्या ही ख़ई होगाते याद मिक लिए गर जाँगे ज़े एगे वुत हैं ड़ो है ,matched_token=ज़,clips/489675_seg10_filled_pause_42aef6ce.wav
+294893,489675,hi,filled_pause,259.53,267.93,एक बार एसी में साथ भी वाख क्या हूँता एक महराच्ट के कपल जोडी रही है ,matched_token=हूँ,clips/489675_seg18_filled_pause_50ae4598.wav
+294893,489675,hi,filled_pause,268.53,273.93,गो मेंरे को अपनी अफनी लडकी कहने सुनारे लगते के मेरी लडकी की साथ यहा हूँँये ,matched_token=हूँ,clips/489675_seg19_filled_pause_75c7d976.wav
+294893,489675,hi,filled_pause,278.53,281.93,तो मैंने का टी कि मैं किस प्र कार से आपकी मदद कर सकता हूँ ,matched_token=हूँ,clips/489675_seg21_filled_pause_fd18728d.wav
+294893,489675,hi,filled_pause,350.68,405.59,एक बड़ मुश़ उसके उसके ट्पूछने के आपन अपन सींदि थी ठं सानि आपन फुँश के अपन मयहाथ नहीं तुछगर्एद नहीं बहुत आपन अपन से पझुझा लेके हों उहँ अपन देख्चिन लगा तो आपन देख्टेट ओर लगता है कि साले क,matched_token=उह,clips/489675_seg23_filled_pause_04dfd674.wav
+294893,489675,hi,hesitation_pause,82.72,115.4,,"gap_label=true_silence_hesitation, rms=0.0097, flatness=0.3138",gap_clips/489675_gap_true_silence_hesitation_daf72988.wav
+294893,489675,hi,hesitation_pause,150.66,151.66,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3376",gap_clips/489675_gap_true_silence_hesitation_12819ded.wav
+294893,489675,hi,hesitation_pause,211.05,229.57,,"gap_label=true_silence_hesitation, rms=0.0097, flatness=0.3392",gap_clips/489675_gap_true_silence_hesitation_38af9d36.wav
+294893,489675,hi,hesitation_pause,537.1,538.1,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.2694",gap_clips/489675_gap_true_silence_hesitation_81d9bae7.wav
+25489,489638,hi,filled_pause,1.83,50.09,अभसी चिज्गय एंना अपने उपने पुर जीववै निमदर देतीं जब अपने लग गॉपन कुछ कोरो रूए बब़ा चलाए कि अपनी बेश्टि किसिक अच्छा होग यहा हूँ फिर आंगे भी इकच्छा हूती कि चलो भईआ भईगनो करना चेए अच्छी भाते यह �,matched_token=हूँ,clips/489638_seg0_filled_pause_20641179.wav
+25489,489638,hi,filled_pause,1.83,50.09,अभसी चिज्गय एंना अपने उपने पुर जीववै निमदर देतीं जब अपने लग गॉपन कुछ कोरो रूए बब़ा चलाए कि अपनी बेश्टि किसिक अच्छा होग यहा हूँ फिर आंगे भी इकच्छा हूती कि चलो भईआ भईगनो करना चेए अच्छी भाते यह �,matched_token=आं,clips/489638_seg0_filled_pause_cfca8933.wav
+25489,489638,hi,filled_pause,49.69,96.28,अलागी किसी की मडद करना है किसी मडद पाना है कि एसा एसावस होता है जो कही नागी अंदरी सांदी और खुषी प्रडांगर होता है,matched_token=अं,clips/489638_seg1_filled_pause_7f4f14f4.wav
+25489,489638,hi,filled_pause,96.88,104.28,किसी मेरे सा लिग बार हुए कि मैं चरवा कुलेज की दिनो की वात है जब मैं अपने कुलेज गया हूँ अत नाया नाया था,matched_token=हूँ,clips/489638_seg2_filled_pause_fe87f1fc.wav
+25489,489638,hi,filled_pause,103.88,110.28,तो बही वहाँपे डोक्मेंट सब मेंट होने थे अब वहाँपे ज़से की नाया समय था तो बहुसते श्टॉरेंट साई होगे तें,matched_token=ज़,clips/489638_seg3_filled_pause_17a9daf6.wav
+25489,489638,hi,filled_pause,109.88,163.42,अब मुझे वहाँपे सब है के गय हूँए मैं को तींचा गंटे होगे बट मेरे वहाँपे सुनी नीरा है तो उस परस्टिते में एक साअ राके बूलते हैं कि वो बिटा की वो परेशानु क्या प्रोब्लम होगे तो वो सुनते हैं तो वो बोलते हैं ,matched_token=हूँ,clips/489638_seg4_filled_pause_1d228d73.wav
+105360,781184,hi,hesitation_pause,74.67,79.96,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.4550",gap_clips/781184_gap_true_silence_hesitation_2633c823.wav
+105360,781184,hi,hesitation_pause,104.86,109.77,,"gap_label=true_silence_hesitation, rms=0.0011, flatness=0.2269",gap_clips/781184_gap_true_silence_hesitation_ff6f3afd.wav
+105360,781184,hi,hesitation_pause,113.09,115.01,,"gap_label=true_silence_hesitation, rms=0.0045, flatness=0.1667",gap_clips/781184_gap_true_silence_hesitation_1eba4b81.wav
+105360,781184,hi,hesitation_pause,531.17,539.48,,"gap_label=breath_hesitation, rms=0.0140, flatness=0.3038",gap_clips/781184_gap_breath_hesitation_92c4ab4e.wav
+95637,781268,hi,filled_pause,131.66,150.06,तो हमें यही ज़ाब जोया सब प्यच्छी बड़ मतलव नकु लगे के आँ यह यह बन्दा यह थीग हैं हमारा एंप्रश्यन उपर अच्छा बड़ ,matched_token=ज़,clips/781268_seg14_filled_pause_9f3e279c.wav
+95637,781268,hi,filled_pause,223.38,226.78,इस्टे एक लीख्स का ज़ा होना भो जरूरी है ,matched_token=ज़,clips/781268_seg22_filled_pause_67874dcd.wav
+95637,781268,hi,filled_pause,230.38,234.78,उनका ज़ा होना बोस रहुरी है योक अगर वो ,matched_token=ज़,clips/781268_seg24_filled_pause_63052298.wav
+95637,781268,hi,filled_pause,297.94,301.34,वोहांपे क्या हूँआता जो अफिस में क्या होँआता ,matched_token=हूँ,clips/781268_seg30_filled_pause_4648d552.wav
+95637,781268,hi,filled_pause,465.55,469.95,अच्छना किलाने से भे भाज़े ज़्ो जाते हैं,matched_token=ज़,clips/781268_seg37_filled_pause_9fd00d60.wav
+95637,781268,hi,filled_pause,532.06,538.46,मैं भी ज़ोब कोई थी है भी भी दोसाल पहले गुड़ुगाम में ज़ोब कोई रही थी,matched_token=ज़,clips/781268_seg44_filled_pause_bc99259f.wav
+95637,781268,hi,filled_pause,617.78,620.18,आप शब आप भी रही हूँ,matched_token=हूँ,clips/781268_seg55_filled_pause_b4faaa32.wav
+95637,781268,hi,hesitation_pause,7.41,8.21,,"gap_label=true_silence_hesitation, rms=0.0020, flatness=0.4607",gap_clips/781268_gap_true_silence_hesitation_19f514cb.wav
+95637,781268,hi,hesitation_pause,14.23,18.52,,"gap_label=true_silence_hesitation, rms=0.0057, flatness=0.7130",gap_clips/781268_gap_true_silence_hesitation_fe2a1c9c.wav
+95637,781268,hi,hesitation_pause,21.14,37.02,,"gap_label=breath_hesitation, rms=0.0129, flatness=0.7699",gap_clips/781268_gap_breath_hesitation_b7fadd0b.wav
+95637,781268,hi,hesitation_pause,471.55,472.27,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7314",gap_clips/781268_gap_true_silence_hesitation_4f7da3ca.wav
+95637,781268,hi,hesitation_pause,473.67,475.43,,"gap_label=true_silence_hesitation, rms=0.0020, flatness=0.6784",gap_clips/781268_gap_true_silence_hesitation_1cc2821b.wav
+95637,781268,hi,hesitation_pause,479.67,486.85,,"gap_label=true_silence_hesitation, rms=0.0069, flatness=0.8388",gap_clips/781268_gap_true_silence_hesitation_2c62e411.wav
+295937,663529,hi,filled_pause,248.42,251.82,उज़ा मैं अपने सहर पहुज गये तो तीटी नहीं हम तो,matched_token=ज़,clips/663529_seg6_filled_pause_6afa4b1c.wav
+10692,661461,hi,filled_pause,63.99,67.71,इस से अम बगर पता जोल दाए की ज़से हाँ गयापे,matched_token=ज़,clips/661461_seg10_filled_pause_e944ab99.wav
+10692,661461,hi,filled_pause,174.68,178.08,तो अड़ी लेव़ बॉकस में सुन्ता हूँ या फर संगईत पूंता हूँ,matched_token=हूँ,clips/661461_seg26_filled_pause_e41184b0.wav
+10692,661461,hi,filled_pause,311.22,341.62,अदिट बाजु में आप यह एक दॉगान अदिट बाजु में यह नहीं कि दॉगान अदिट बाजु लग़ा बगर भज़ अज्छी मिलत्ती है चिक्की हो गई यह फुप टिल्गुर के लड्ड्दू होगे तो में वो अईशा क्ईट के लाता हूँ जब भी मैं वहाँ आ�,matched_token=ज़,clips/661461_seg42_filled_pause_84ceb41a.wav
+10692,661461,hi,filled_pause,311.22,341.62,अदिट बाजु में आप यह एक दॉगान अदिट बाजु में यह नहीं कि दॉगान अदिट बाजु लग़ा बगर भज़ अज्छी मिलत्ती है चिक्की हो गई यह फुप टिल्गुर के लड्ड्दू होगे तो में वो अईशा क्ईट के लाता हूँ जब भी मैं वहाँ आ�,matched_token=हूँ,clips/661461_seg42_filled_pause_a1901fbc.wav
+10692,661461,hi,filled_pause,341.22,371.62,त्रिनिख जाता हूँ डवाय यह वगरा लेने के जु तो मैं रव अँशा उचको करिट किलाग रए हूँ के एक मैंमरी है यह यह यह यह यह यह वाँगी तुमें तुब इसको तुहराता है बी हो बाभर भार जब भी अई ख्लिनिख जाना होता. अज्चा यह आनु,matched_token=अँ,clips/661461_seg43_filled_pause_6a4fd5d1.wav
+10692,661461,hi,filled_pause,341.22,371.62,त्रिनिख जाता हूँ डवाय यह वगरा लेने के जु तो मैं रव अँशा उचको करिट किलाग रए हूँ के एक मैंमरी है यह यह यह यह यह यह वाँगी तुमें तुब इसको तुहराता है बी हो बाभर भार जब भी अई ख्लिनिख जाना होता. अज्चा यह आनु,matched_token=हूँ,clips/661461_seg43_filled_pause_189dc2b0.wav
+10692,661461,hi,hesitation_pause,97.2,125.6,,"gap_label=true_silence_hesitation, rms=0.0038, flatness=0.6875",gap_clips/661461_gap_true_silence_hesitation_bbff1385.wav
+10692,661461,hi,hesitation_pause,132.6,133.6,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5968",gap_clips/661461_gap_true_silence_hesitation_359934fd.wav
+10692,661461,hi,hesitation_pause,243.33,275.26,,"gap_label=true_silence_hesitation, rms=0.0033, flatness=0.8341",gap_clips/661461_gap_true_silence_hesitation_c8122c69.wav
+10692,661461,hi,hesitation_pause,276.26,280.26,,"gap_label=breath_hesitation, rms=0.0184, flatness=0.4705",gap_clips/661461_gap_breath_hesitation_1a853dad.wav
+10692,661461,hi,hesitation_pause,282.26,296.68,,"gap_label=true_silence_hesitation, rms=0.0047, flatness=0.5529",gap_clips/661461_gap_true_silence_hesitation_fb38db6c.wav
+171333,583533,hi,filled_pause,254.9,259.5,बद्ती तो नहीं ज़ारा है बल बगर किसने ज़ारा दिया तो तरन तो बल बन गर देगा ,matched_token=ज़,clips/583533_seg0_filled_pause_2efce2ae.wav
+171333,583533,hi,filled_pause,275.1,278.5,उपनके चाछ ज़े जो परना पसनग तर दीख थी ,matched_token=ज़,clips/583533_seg4_filled_pause_a6f3aac8.wav
+171333,583533,hi,filled_pause,507.5,510.9,खोसम सेर कर जेकर हूँए खाथा ,matched_token=हूँ,clips/583533_seg8_filled_pause_8286bf78.wav
+171333,583533,hi,filled_pause,546.82,577.22,अगड़ तवी जोड बहुट बागडूत भी वो प्रासिदन जिम करेएगा बरकाउट करेगा खाखी और सक्तिया उसक्तिया वो अंडर से वो सक्तिषाली रहेगे अच्छन राद को नकल गलताडा एगा और भचाने किलेगे गिशेगे गशेगे किसेगे ज़ेखा ठ,matched_token=अं,clips/583533_seg10_filled_pause_be03ae48.wav
+171333,583533,hi,filled_pause,546.82,577.22,अगड़ तवी जोड बहुट बागडूत भी वो प्रासिदन जिम करेएगा बरकाउट करेगा खाखी और सक्तिया उसक्तिया वो अंडर से वो सक्तिषाली रहेगे अच्छन राद को नकल गलताडा एगा और भचाने किलेगे गिशेगे गशेगे किसेगे ज़ेखा ठ,matched_token=ज़,clips/583533_seg10_filled_pause_c854b100.wav
+171333,583533,hi,filled_pause,643.62,646.76,जब कुई शब आंफ्र मैं धेखे लेंगे तु परना किस बाद्खा,matched_token=आं,clips/583533_seg11_filled_pause_67a45438.wav
+171333,583533,hi,hesitation_pause,265.3,266.3,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.1588",gap_clips/583533_gap_true_silence_hesitation_a4584c7a.wav
+219021,583334,hi,filled_pause,178.54,210.47,और कईवार ना हम अपने ज़े से ब्यापार करना वेस में लिकाई तुर ना उसको आदेदाम में या कुछ पैसे में अपने दुस्नों को पेषते थें कि भाई मेंने पास ये कुमिक से हैं इसके दस अंक मैंने रख्खेव हुए तु में चाहिए तु मैं,matched_token=अं,clips/583334_seg9_filled_pause_9fb60f53.wav
+219021,583334,hi,filled_pause,178.54,210.47,और कईवार ना हम अपने ज़े से ब्यापार करना वेस में लिकाई तुर ना उसको आदेदाम में या कुछ पैसे में अपने दुस्नों को पेषते थें कि भाई मेंने पास ये कुमिक से हैं इसके दस अंक मैंने रख्खेव हुए तु में चाहिए तु मैं,matched_token=ज़,clips/583334_seg9_filled_pause_cb040779.wav
+219021,583334,hi,repetition,220.73,300.52,हा हा हा हा जी जी जी जी,matched_token=हा हा,clips/583334_seg12_repetition_437e2f5e.wav
+219021,583334,hi,hesitation_pause,56.83,108.05,,"gap_label=breath_hesitation, rms=0.0151, flatness=0.4165",gap_clips/583334_gap_breath_hesitation_548b0259.wav
+219021,583334,hi,hesitation_pause,118.05,178.74,,"gap_label=breath_hesitation, rms=0.0126, flatness=0.5300",gap_clips/583334_gap_breath_hesitation_2aeee490.wav
+219021,583334,hi,hesitation_pause,300.32,432.45,,"gap_label=breath_hesitation, rms=0.0108, flatness=0.5806",gap_clips/583334_gap_breath_hesitation_515f99ce.wav
+219021,583334,hi,hesitation_pause,504.5,516.73,,"gap_label=true_silence_hesitation, rms=0.0007, flatness=0.9581",gap_clips/583334_gap_true_silence_hesitation_587f26f6.wav
+219021,583334,hi,hesitation_pause,521.73,571.46,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.9333",gap_clips/583334_gap_true_silence_hesitation_755bd2ef.wav
+219021,583334,hi,hesitation_pause,590.14,591.14,,"gap_label=true_silence_hesitation, rms=0.0068, flatness=0.2967",gap_clips/583334_gap_true_silence_hesitation_712e4943.wav
+219021,583334,hi,hesitation_pause,625.14,657.41,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.9262",gap_clips/583334_gap_true_silence_hesitation_2c4b8a4f.wav
+250439,798121,hi,filled_pause,228.75,231.15,तो आप क्या हूँः हम रींग पहन्ड़े का,matched_token=हूँ,clips/798121_seg7_filled_pause_be75178f.wav
+250439,798121,hi,hesitation_pause,713.38,734.84,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.7820",gap_clips/798121_gap_true_silence_hesitation_58705be5.wav
+237998,783966,hi,filled_pause,143.61,174.01,अपन शुछ ले वापिस दे देना तो सबसे वेस दे यह यह यह यह जिसे मेरा एक दोस्ते के साथ हुए इसले मिरको तुरा याडे कि यह जीजे हूँए ती उसने फिर मिरको आगे बता है यार मैं तो वहां देना बुल्गे आप गुत बुल्गे अरो लेना ,matched_token=हूँ,clips/783966_seg8_filled_pause_c26327e8.wav
+237998,783966,hi,filled_pause,304.61,307.01,तो सथे अप ज़़ साप तो अप की बाते सच्या रेए कपी,matched_token=ज़,clips/783966_seg12_filled_pause_48502827.wav
+237998,783966,hi,filled_pause,430.44,460.84,तो उगर तो गर एक सा के दीया तो अपने को मन और मस्टिख्ष पे फिर भोछ भोछ पढज तो और खयाते है ना फिर तो खयाते है कि यार यार एसे तो में क्यों उचीया है नि तो मेंगे गलत अ अएजाम किसे लगा दिया कि यार में गोचोरी क,matched_token=अ अ,clips/783966_seg23_filled_pause_9d7ada6a.wav
+237998,783966,hi,filled_pause,709.14,713.84,तो अपन उस्छे बाते करे है लेक्छन वही वेक्टी ख़ये थी लगा हूँ आये.,matched_token=हूँ,clips/783966_seg25_filled_pause_2de835f8.wav
+213211,400490,hi,filled_pause,0.71,9.11,अग नहीं बनात बताते हूँ आप अप तो फीग में वुज पल रुगते हो ड़ा ,matched_token=हूँ,clips/400490_seg0_filled_pause_77d1f396.wav
+213211,400490,hi,filled_pause,54.41,84.81,पर अप क्या ही करस पर जो हुना ता वो तो हुग या पिर मैं काफी दे तक खाफिग में भी प्शकर बस तैंद भी देख सब भाँ निकलती हूँ ती ती बस शुड जाती ती ती श्कारन्द और में वोगत मुस्किलो थी ती श्कारन्द मैं कही भी समझे,matched_token=हूँ,clips/400490_seg4_filled_pause_d0ef69f4.wav
+213211,400490,hi,filled_pause,252.29,256.69,देज़ से नहीं अग जल्जी से निकलने की कोसिस करूएं,matched_token=ज़,clips/400490_seg20_filled_pause_ceb2c01a.wav
+213211,400490,hi,filled_pause,749.16,751.88,अं Νुवाँ है जब आप गल एंथम philosopher,matched_token=अं,clips/400490_seg22_filled_pause_2f015655.wav
+213211,400490,hi,filled_pause,925.7,936.26,ज़ भी तरेंड़़ी हो नहीं जंदी आँई गर पुकी मेरी से गंख़टी से मैंगला तरेंड़ी इस वाज़त से डेरी हो गाए.,matched_token=ज़,clips/400490_seg37_filled_pause_197ae8ec.wav
+213211,400490,hi,filled_pause,935.86,940.08,हमें आपने सुभीधा हूँ लिएखाँ हैं तो हमें आपने आपने सूभईदा हूँ ,matched_token=हूँ,clips/400490_seg38_filled_pause_50ef0f57.wav
+213211,400490,hi,filled_pause,968.26,974.1,पर उसने मेंट्रो से काछी देरी हूँझे तो मैं गरंपे पैल पहली बता दितें ज्यों बही बस चुड़े हैं.,matched_token=हूँ,clips/400490_seg42_filled_pause_924e33d4.wav
+213211,400490,hi,filled_pause,1063.41,1070.81,या आपको इक्ड़ुँ ज़ुए पुर्ट जाना ज़ाए ,matched_token=ज़,clips/400490_seg46_filled_pause_4a69a85a.wav
+213211,400490,hi,filled_pause,1080.41,1085.81,और हम कोई भी अपने एवेंचर पुरट ना ज़ाए ,matched_token=ज़,clips/400490_seg49_filled_pause_a8bdc16f.wav
+213211,400490,hi,filled_pause,1085.41,1118.82,अद पनियों कषामणग ना करे याँ ख़ूप कोईगे योग़ी अपनी येवेंज़े पुट्रम ज़र्दी पाँषपा टाईम सम्में पे पाँआट जाएना की देख सी पुझटे और वआप याप याईगे सूड है सब क्यी वाथे टे यागगगगगगगगगगगगग,matched_token=ज़,clips/400490_seg50_filled_pause_1e9d783c.wav
+213211,400490,hi,filled_pause,1118.42,1123.48,अंडवाननी वाड़ आप अपने दियां रेक्छी अप और तेयाण रेक्छी,matched_token=अं,clips/400490_seg51_filled_pause_233e5a43.wav
+213211,400490,hi,hesitation_pause,129.2,210.55,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.8813",gap_clips/400490_gap_true_silence_hesitation_73a85782.wav
+213211,400490,hi,hesitation_pause,756.64,765.24,,"gap_label=true_silence_hesitation, rms=0.0060, flatness=0.8309",gap_clips/400490_gap_true_silence_hesitation_09bd9443.wav
+137928,400503,hi,filled_pause,336.62,340.02,जब हमाई तो नीज़ा थे,matched_token=ज़,clips/400503_seg22_filled_pause_d262779b.wav
+137928,400503,hi,filled_pause,339.62,342.02,तो रहीं तो हमें उतना खराज़ नहीं तेख्छा,matched_token=ज़,clips/400503_seg23_filled_pause_cae1f861.wav
+137928,400503,hi,filled_pause,351.62,357.18,भी अस्छा नी रबता और में कापी अप्सोस कानुवाँ होता है तो मैं ये मान ती हूँ की,matched_token=हूँ,clips/400503_seg29_filled_pause_2726b072.wav
+137928,400503,hi,filled_pause,606.24,636.64,अगर परिवार भाईए भरिशान अप आप एक पार फों लगा तो ने भताद अतेनी चाही है कि मेरी बस चुट गए यह तो मुझे थोडी देइड हो सकती यह यह उंगका अनुवों ले सकते की अगर पस चुट ज़ आय तो मैं क्या क्या करूँँँँँउँउउउउ�,matched_token=ज़,clips/400503_seg38_filled_pause_692bf692.wav
+137928,400503,hi,filled_pause,696.0,726.4,आप ज़ोंगा लग से मेंटीं कर श़ना चायगे जिसे मागे चर के पटीशानी ना और हमें आपनी अनुबहो ये नहों की रहाँ भाद में आपनी असी पबी पटीशानी वो कर सामना करे इसे लिए हमें समच से पहले पहोट्चने की आदध लगाने चाये और ,matched_token=ज़,clips/400503_seg43_filled_pause_6d73ab03.wav
+137928,400503,hi,filled_pause,1019.98,1114.04,अपका देना चिबने गर्वालो को कि हम आँसी सीचवेशन अस पर मिस्ते हम आप फ़स गया है कि जिसकी वज़से हमार देज चुट गया बस्या कुछ हो गया इसकी वज़से इस वज़से हम नो कुछ ना कर पाए इसी वज़से हम को जाना चाही है ताइम प,matched_token=ज़,clips/400503_seg44_filled_pause_bdac394e.wav
+212988,857737,hi,filled_pause,50.51,53.59,मैं ज़त सarently शी किलने जाय गा राप देgraph,matched_token=ज़,clips/857737_seg5_filled_pause_0f764026.wav
+212988,857737,hi,false_start,302.33,320.64,तो यस तरक गम गम के भी खेले हैं क्या चिप-चिपाई वाला,matched_token=प-,clips/857737_seg26_false_start_4ccc95e6.wav
+212988,857737,hi,hesitation_pause,53.39,54.13,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2534",gap_clips/857737_gap_true_silence_hesitation_703d974c.wav
+212988,857737,hi,hesitation_pause,64.73,123.18,,"gap_label=true_silence_hesitation, rms=0.0053, flatness=0.3808",gap_clips/857737_gap_true_silence_hesitation_934f878e.wav
+212988,857737,hi,hesitation_pause,132.86,215.56,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.8646",gap_clips/857737_gap_true_silence_hesitation_1a11aa94.wav
+212988,857737,hi,hesitation_pause,224.21,239.15,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.4903",gap_clips/857737_gap_true_silence_hesitation_036647c7.wav
+212988,857737,hi,hesitation_pause,240.15,240.87,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.1531",gap_clips/857737_gap_true_silence_hesitation_fc27f214.wav
+212988,857737,hi,hesitation_pause,241.65,256.8,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.7387",gap_clips/857737_gap_true_silence_hesitation_f6453131.wav
+212988,857737,hi,hesitation_pause,281.92,288.77,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7902",gap_clips/857737_gap_true_silence_hesitation_409e5130.wav
+212988,857737,hi,hesitation_pause,377.22,550.27,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.6164",gap_clips/857737_gap_true_silence_hesitation_a6ff1811.wav
+286493,856801,hi,filled_pause,12.56,23.08,उब पषल कर जाती है तवम पुर यें चाफ कर गे बाँब पुर यें सी पीचगतर नाते ही गडम पुर ग़ाँण जैसी तैएर की आप दोज़ को हम तो आँसा और ते गर थे यें,matched_token=ज़,clips/856801_seg3_filled_pause_75696189.wav
+286493,856801,hi,filled_pause,329.32,359.72,बहुं क्या काँ बहुते दे दे के आद शोपना खेल दे दे मतला बे नहीं से आदद दोच जाटे थे और लेग जन्को बहुल दे दे दे भाई औं चोपर आहीं तो मैं को दुडन आ फिर पहले जिस को तो सब से बहल देख देख था बोगा उड़ो जाता था त,matched_token=आह,clips/856801_seg13_filled_pause_9ec846f1.wav
+286493,856801,hi,filled_pause,429.08,431.84,अग ज़ेसे कि जब मैं इस्कूल में पारताता ,matched_token=ज़,clips/856801_seg20_filled_pause_9671a914.wav
+286493,856801,hi,filled_pause,501.7,504.1,यह तेंग को यह से आज़े से एज़े करना ,matched_token=ज़,clips/856801_seg35_filled_pause_386fcf45.wav
+286493,856801,hi,filled_pause,639.43,641.83,अप अप अप यंदोर्च के में पचन खर देते कि अंकी,matched_token=अं,clips/856801_seg46_filled_pause_4e4fb120.wav
+286493,856801,hi,filled_pause,858.7,911.21,कमजोरी रही आते हैं और वो जाज़ा तीभी मवाल यही देख ते रहाते हैं यस तरा सब वो मेंडले विष्ट्रा वो नहीं पारते हैं तो आप मेंसा शिर्धा देता है आजकल छोटे-छोटे बच्चों के देख लिए हैं आख के कमजोरी रहीं जाज़ा माल,matched_token=ज़,clips/856801_seg62_filled_pause_b870e245.wav
+286493,856801,hi,filled_pause,910.81,1011.64,और जाज़ा बच्च्पन के खेल में करकेटी पचन ता और आपको कुने से खेल पचन ता इंजी इंजी विल्फुल सहीं वोल रहे आपा बाहर जागे खेलना पड़ता ता आपने वोद मवाल गंकोईष्टल मवाली नहीं होतेते ना वो कीपेट माल होतेते उन,matched_token=ज़,clips/856801_seg63_filled_pause_f0d0de74.wav
+286493,856801,hi,hesitation_pause,22.88,135.22,,"gap_label=true_silence_hesitation, rms=0.0068, flatness=0.7764",gap_clips/856801_gap_true_silence_hesitation_f7c93a53.wav
+286493,856801,hi,hesitation_pause,478.62,479.62,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8902",gap_clips/856801_gap_true_silence_hesitation_7b03cd16.wav
+286493,856801,hi,hesitation_pause,483.62,484.62,,"gap_label=true_silence_hesitation, rms=0.0004, flatness=0.7581",gap_clips/856801_gap_true_silence_hesitation_d1dd2c67.wav
+286493,856801,hi,hesitation_pause,490.62,492.9,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.8225",gap_clips/856801_gap_true_silence_hesitation_bc654abb.wav
+286493,856801,hi,hesitation_pause,657.63,734.52,,"gap_label=breath_hesitation, rms=0.0132, flatness=0.6495",gap_clips/856801_gap_breath_hesitation_692a4d5c.wav
+286493,856801,hi,hesitation_pause,792.39,858.9,,"gap_label=breath_hesitation, rms=0.0199, flatness=0.5939",gap_clips/856801_gap_breath_hesitation_2f5e0592.wav
+241864,301080,hi,filled_pause,5.78,10.74,गर और वा वाँ से थाया माच़ ज़ाना आता,matched_token=ज़,clips/301080_seg1_filled_pause_4668b8b7.wav
+241864,301080,hi,filled_pause,13.03,22.03,ज़़ संतूलन मनानावा राड़ है इसके भाड़नि सब,matched_token=ज़,clips/301080_seg2_filled_pause_477b4d12.wav
+241864,301080,hi,filled_pause,27.07,117.75,जब जाखार च़ालाना सिके ज़ुश्वाश कहें औधर उगर से और इगर बताईगा जए छोज्चा सावार लेन का मजा एक वीषाल गा ,matched_token=ज़,clips/301080_seg4_filled_pause_79f13925.wav
+241864,301080,hi,filled_pause,164.09,174.58,ज़ाना लग. मैं नहीं करताना.,matched_token=ज़,clips/301080_seg14_filled_pause_851c78b0.wav
+241864,301080,hi,filled_pause,182.69,192.44,ज़क ज़...,matched_token=ज़,clips/301080_seg15_filled_pause_00605030.wav
+241864,301080,hi,filled_pause,192.08,193.08,ज़क ताभा था.,matched_token=ज़,clips/301080_seg16_filled_pause_ce7727df.wav
+241864,301080,hi,filled_pause,193.44,201.42,ज़क शाएकलका पूए चलारा है नहीं भे लिक बजा.,matched_token=ज़,clips/301080_seg17_filled_pause_b3db639a.wav
+241864,301080,hi,filled_pause,201.46,207.9,चोता सा चोता बच्चा भे आब विस्खो टी बाएक ज़क.,matched_token=ज़,clips/301080_seg18_filled_pause_feea39b2.wav
+241864,301080,hi,filled_pause,207.58,218.41,ज़क ज़क बाएक चलाने किلिए बेशंद्नंग भेनाठा आप था है.,matched_token=ज़,clips/301080_seg19_filled_pause_2c152389.wav
+241864,301080,hi,filled_pause,268.54,278.98,ते कि अँच,matched_token=अँ,clips/301080_seg32_filled_pause_9ac9937f.wav
+241864,301080,hi,filled_pause,340.68,343.08,अँच होता है इसा,matched_token=अँ,clips/301080_seg47_filled_pause_d48bea72.wav
+172174,301057,hi,filled_pause,270.26,273.54,हम में का सीख रही हूँ इसली ए ,matched_token=हूँ,clips/301057_seg25_filled_pause_448a9aac.wav
+175313,367249,hi,filled_pause,345.18,351.44,के वह कववे तराओल करते हैं रोड बे जब जा थे हैं तो डाबे पे ज़रुड खाना काते हैं.,matched_token=ज़,clips/367249_seg10_filled_pause_81fe3fb0.wav
+217221,366972,hi,filled_pause,177.86,264.71,अपने चलान करनेगा उस्वें दो चलो क्या एक आर्षाद को भी बिल्खुड भी आंपर फिर भी कभी तो अगर तो सब कुई थी को तो खीगे नहीं तो कभी भी पूलिस्ट कुड से चलान कर देती खुए जाता है ज़से कभी गवी वोता है गी मान लो थोडी,matched_token=ज़,clips/366972_seg6_filled_pause_d2480bb9.wav
+217221,366972,hi,filled_pause,177.86,264.71,अपने चलान करनेगा उस्वें दो चलो क्या एक आर्षाद को भी बिल्खुड भी आंपर फिर भी कभी तो अगर तो सब कुई थी को तो खीगे नहीं तो कभी भी पूलिस्ट कुड से चलान कर देती खुए जाता है ज़से कभी गवी वोता है गी मान लो थोडी,matched_token=आं,clips/366972_seg6_filled_pause_1b03d413.wav
+217221,366972,hi,filled_pause,264.31,281.07,अंगर भी नहीं कर गवी बाछ है बाबसा रहीं तpe ,matched_token=अं,clips/366972_seg7_filled_pause_e021b927.wav
+217221,366972,hi,hesitation_pause,36.36,178.06,,"gap_label=true_silence_hesitation, rms=0.0052, flatness=0.4677",gap_clips/366972_gap_true_silence_hesitation_58b1f1ed.wav
+217221,366972,hi,hesitation_pause,331.56,470.5,,"gap_label=true_silence_hesitation, rms=0.0043, flatness=0.4574",gap_clips/366972_gap_true_silence_hesitation_258bf669.wav
+98470,269907,hi,filled_pause,123.03,160.22,अब उमेंटिग आना मुझे सुन्ना हो तो इनका सुन्नूते हूँ उंभो उगा बोलते है मुझे नाम याज नीा आद नीवाग उजे सुना होँगा एक टेखा होगा बडनायमाइज नीमुजे याज नीमुजे याज एक वो बहुद कब हुँगी अप आप पतुप �,matched_token=हूँ,clips/269907_seg6_filled_pause_006692f2.wav
+98470,269907,hi,filled_pause,223.63,254.03,सी निए नक साथ है ये आब वी जो थो वो थो चोटी मानते है पे वो थी आँ नाम या थे की नाम मैं वोल जातिए हों ये और वो जाना ये एक पेम प्रभोग का बरसरहा आँसे करते यो बोज़ा सार अगा ना मूने गाया आँ न का वी मुडल अरमा,matched_token=ज़,clips/269907_seg12_filled_pause_b27d888b.wav
+98470,269907,hi,filled_pause,301.91,310.31,अभी नीले आमबर यासे कुछ कर के सातु तीरत तेरे आंदर फिर कि उपनो उसे तलास यासे कुछ कर के नहीं है ,matched_token=आं,clips/269907_seg20_filled_pause_a6ac9b77.wav
+98470,269907,hi,filled_pause,495.57,500.05,मुز्इक سے एक दिका है ना. की मैं भी मुँеж्इक से जोणी हूँ.उइझे है.,matched_token=हूँ,clips/269907_seg26_filled_pause_8ea34e59.wav
+98470,269907,hi,filled_pause,594.7,601.66,कोई भी गाना है तो उसका मतलग तो समज्वनी आता है ये अंगी जाना तो खाजस तर के ,matched_token=अं,clips/269907_seg34_filled_pause_4a5bce7c.wav
+98470,269907,hi,filled_pause,632.96,651.92,अग याज कर जनर्ष्ठ्न के नहींग पर्शण डाटें के धेंग आज के जंभानी के मिप्लःट नहीं घोंगे नहीं जन्ज़ी चृन डाते है नहीं चोंगे ज्छी नहीं देए चान्द हो stuck ,matched_token=ज़,clips/269907_seg38_filled_pause_183ce392.wav
+98470,269907,hi,hesitation_pause,49.26,54.25,,"gap_label=true_silence_hesitation, rms=0.0023, flatness=0.4123",gap_clips/269907_gap_true_silence_hesitation_4526fee3.wav
+98470,269907,hi,hesitation_pause,165.16,167.26,,"gap_label=true_silence_hesitation, rms=0.0003, flatness=0.4503",gap_clips/269907_gap_true_silence_hesitation_348bbda1.wav
+98470,269907,hi,hesitation_pause,169.98,171.24,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.3061",gap_clips/269907_gap_true_silence_hesitation_14f731ab.wav
+98470,269907,hi,hesitation_pause,174.02,175.58,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2630",gap_clips/269907_gap_true_silence_hesitation_c149bafe.wav
+98470,269907,hi,hesitation_pause,179.36,180.2,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3681",gap_clips/269907_gap_true_silence_hesitation_4721b914.wav
+98470,269907,hi,hesitation_pause,183.02,223.83,,"gap_label=true_silence_hesitation, rms=0.0067, flatness=0.2027",gap_clips/269907_gap_true_silence_hesitation_b0397b22.wav
+98470,269907,hi,hesitation_pause,328.34,408.7,,"gap_label=true_silence_hesitation, rms=0.0074, flatness=0.2448",gap_clips/269907_gap_true_silence_hesitation_e55419e3.wav
+98470,269907,hi,hesitation_pause,504.43,505.63,,"gap_label=true_silence_hesitation, rms=0.0001, flatness=0.2249",gap_clips/269907_gap_true_silence_hesitation_4a11fa34.wav
+98470,269907,hi,hesitation_pause,508.67,511.73,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/269907_gap_true_silence_hesitation_b5ec3acc.wav
+98470,269907,hi,hesitation_pause,516.71,547.21,,"gap_label=true_silence_hesitation, rms=0.0059, flatness=0.1842",gap_clips/269907_gap_true_silence_hesitation_5300ae33.wav
+98470,269907,hi,hesitation_pause,601.46,607.02,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.5660",gap_clips/269907_gap_true_silence_hesitation_53b9372e.wav
+98470,269907,hi,hesitation_pause,651.72,778.92,,"gap_label=true_silence_hesitation, rms=0.0054, flatness=0.3749",gap_clips/269907_gap_true_silence_hesitation_71bc627b.wav
+98470,269907,hi,hesitation_pause,780.92,785.31,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.6401",gap_clips/269907_gap_true_silence_hesitation_b41f57d7.wav
+218790,270037,hi,filled_pause,102.15,108.26,नहीं ये केके ने गाया हूँओा यै,matched_token=हूँ,clips/270037_seg9_filled_pause_aecf70bd.wav
+218790,270037,hi,filled_pause,107.86,116.85,नहीं नहीं के शवर कुमारनी के के युंका नाम अंका फुल्सों तो नहीं पदा मुझे,matched_token=अं,clips/270037_seg10_filled_pause_a27b8077.wav
+218790,270037,hi,filled_pause,628.92,707.99,अंको है ये तो है जैसे अम मुझे तो इतना एक स्विरन्स नहीं है लता जी के गाने का यो कि मैं भी कहने कही आज की जंगरेशन का हो लेकि मुझे मुझे ये दैएप पकेर अतने पसन नहीं आते मुल्लग हानी सिंग तक थी कै लेकिं जो अ,matched_token=अं,clips/270037_seg24_filled_pause_b644539b.wav
+218790,270037,hi,filled_pause,707.59,740.94,जैस उनके बड़ा होगा 2010-11 से जलना चलू है भी भीज भीच में थोडा वो उनको कुच हो गया तनो कुई बिमारी होगे तुमको शाएत खैंसर अंसर ये तो है ,matched_token=अं,clips/270037_seg25_filled_pause_276aaa86.wav
+218790,270037,hi,filled_pause,740.54,793.07,आप लास तोपक है नहीं आर्टिस्त के साथ मिल्कर एक्ष्टोर करना तो नहीं आर्टिस्त तब क्या कहें वैसे आर्जीत सिंग लोग भी नहीं है अभी तो जी आब वो तो आवर भीन सोंगे जो लिए तो पुरे तोपक कवर होते हैं हम करवाशेशन कर ,matched_token=अं,clips/270037_seg26_filled_pause_37995c2e.wav
+214507,319105,hi,filled_pause,113.87,118.11,और जो नाया ज़ेशेमान लीज़े आपन एकशी नाय सकुल में गये.,matched_token=ज़,clips/319105_seg5_filled_pause_24f2dc84.wav
+214507,319105,hi,filled_pause,195.22,199.84,आप कोभी कि भी अन से गगाईू मों ज़ में आपको नर्वस भी लूओ,matched_token=ज़,clips/319105_seg18_filled_pause_d8489161.wav
+214507,319105,hi,filled_pause,236.1,237.58,ज़े,matched_token=ज़,clips/319105_seg21_filled_pause_985154af.wav
+214507,319105,hi,filled_pause,594.69,599.07,जब सारे पच्चे अंदर अपनी टी कलासो में चले राँएंगे,matched_token=अं,clips/319105_seg48_filled_pause_f73d63fc.wav
+214507,319105,hi,hesitation_pause,71.77,73.74,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9543",gap_clips/319105_gap_true_silence_hesitation_c319009b.wav
+214507,319105,hi,hesitation_pause,74.6,77.64,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_d3973eb4.wav
+214507,319105,hi,hesitation_pause,82.06,112.27,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9982",gap_clips/319105_gap_true_silence_hesitation_c714ac3b.wav
+214507,319105,hi,hesitation_pause,113.55,114.07,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.7014",gap_clips/319105_gap_true_silence_hesitation_32e5feb6.wav
+214507,319105,hi,hesitation_pause,122.43,123.09,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_57ea4db9.wav
+214507,319105,hi,hesitation_pause,126.27,126.79,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_f386fc22.wav
+214507,319105,hi,hesitation_pause,129.07,130.07,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.8465",gap_clips/319105_gap_true_silence_hesitation_60cef601.wav
+214507,319105,hi,hesitation_pause,183.98,186.38,,"gap_label=true_silence_hesitation, rms=0.0016, flatness=0.7148",gap_clips/319105_gap_true_silence_hesitation_ed97c1a1.wav
+214507,319105,hi,hesitation_pause,237.38,357.48,,"gap_label=true_silence_hesitation, rms=0.0071, flatness=0.6379",gap_clips/319105_gap_true_silence_hesitation_c10a1335.wav
+214507,319105,hi,hesitation_pause,374.73,375.85,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_d1633f02.wav
+214507,319105,hi,hesitation_pause,389.77,391.01,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_717a5028.wav
+214507,319105,hi,hesitation_pause,392.17,471.85,,"gap_label=breath_hesitation, rms=0.0132, flatness=0.3864",gap_clips/319105_gap_breath_hesitation_5c4c1bde.wav
+214507,319105,hi,hesitation_pause,508.35,512.27,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/319105_gap_true_silence_hesitation_773df72f.wav
+214507,319105,hi,hesitation_pause,516.07,518.08,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.9560",gap_clips/319105_gap_true_silence_hesitation_87e7e2d4.wav
+214507,319105,hi,hesitation_pause,519.8,523.88,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.8334",gap_clips/319105_gap_true_silence_hesitation_4721f7ee.wav
+214507,319105,hi,hesitation_pause,529.44,546.25,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.7646",gap_clips/319105_gap_true_silence_hesitation_e979c615.wav
+214507,319105,hi,hesitation_pause,546.75,551.84,,"gap_label=true_silence_hesitation, rms=0.0017, flatness=0.7750",gap_clips/319105_gap_true_silence_hesitation_f71e2466.wav
+214507,319105,hi,hesitation_pause,648.7,771.39,,"gap_label=true_silence_hesitation, rms=0.0087, flatness=0.5422",gap_clips/319105_gap_true_silence_hesitation_9301d0b0.wav
+214507,319105,hi,hesitation_pause,783.39,839.95,,"gap_label=true_silence_hesitation, rms=0.0090, flatness=0.5353",gap_clips/319105_gap_true_silence_hesitation_19f6b266.wav
+240901,319126,hi,filled_pause,204.18,212.58,तो उहांपे कै कि जो हम फर्स प्रे अदमेशन के बाद जब गयते तो उहांपो हमारे लिए पुरा बडलर निउ था,matched_token=उह,clips/319126_seg13_filled_pause_52707f5b.wav
+240901,319126,hi,filled_pause,213.18,219.58,तो उहांपे हम तो पहले थो एकसाइटे ते कि क्या मडलब सीचनेगो बडल् मिलेगा,matched_token=उह,clips/319126_seg14_filled_pause_128120b3.wav
+240901,319126,hi,filled_pause,504.84,511.24,भी लिठ़ष्टाः को ज़ों कर्दादष्टाः गए तो माडला बो मैने मड़़ चंज गया,matched_token=ज़,clips/319126_seg16_filled_pause_4322f1c9.wav
+240901,319126,hi,filled_pause,539.47,547.87,उसके अनुशाड से हमें ज़से की ताएम पे आना अफर उस मरड़ सीडिल को फोलो करना ,matched_token=ज़,clips/319126_seg21_filled_pause_eea44442.wav
+240901,319126,hi,filled_pause,567.08,570.48,अगर अप लेट मरड़ ज़ोगे तो आपको इंटी नहीं मरड़ दे ,matched_token=ज़,clips/319126_seg24_filled_pause_b61ecf30.wav
+240901,319126,hi,filled_pause,676.86,683.52,म्रोड अट्यन्र नहींच ज़ी एं में वो सच्छेती बढ़़ परशें च्याई तो,matched_token=ज़,clips/319126_seg35_filled_pause_0966473a.wav
+240901,319126,hi,hesitation_pause,70.12,72.78,,"gap_label=true_silence_hesitation, rms=0.0024, flatness=0.3328",gap_clips/319126_gap_true_silence_hesitation_a4edba65.wav
+240901,319126,hi,hesitation_pause,118.48,137.98,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.5830",gap_clips/319126_gap_true_silence_hesitation_9a959068.wav
+240901,319126,hi,hesitation_pause,152.9,153.9,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.5925",gap_clips/319126_gap_true_silence_hesitation_0adc13c9.wav
+240901,319126,hi,hesitation_pause,155.9,169.96,,"gap_label=true_silence_hesitation, rms=0.0008, flatness=0.8342",gap_clips/319126_gap_true_silence_hesitation_39b83877.wav
+240901,319126,hi,hesitation_pause,178.28,183.28,,"gap_label=true_silence_hesitation, rms=0.0042, flatness=0.5731",gap_clips/319126_gap_true_silence_hesitation_96cd22b9.wav
+240901,319126,hi,hesitation_pause,185.28,196.49,,"gap_label=true_silence_hesitation, rms=0.0039, flatness=0.6772",gap_clips/319126_gap_true_silence_hesitation_ce396a73.wav
+240901,319126,hi,hesitation_pause,292.78,505.04,,"gap_label=true_silence_hesitation, rms=0.0081, flatness=0.3698",gap_clips/319126_gap_true_silence_hesitation_3633d7d4.wav
+240901,319126,hi,hesitation_pause,617.73,618.73,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.7680",gap_clips/319126_gap_true_silence_hesitation_ac7af84d.wav
+240901,319126,hi,hesitation_pause,689.36,741.41,,"gap_label=true_silence_hesitation, rms=0.0075, flatness=0.4363",gap_clips/319126_gap_true_silence_hesitation_82bb4931.wav
+240901,319126,hi,hesitation_pause,747.95,768.32,,"gap_label=true_silence_hesitation, rms=0.0006, flatness=0.8498",gap_clips/319126_gap_true_silence_hesitation_c7722f5c.wav
+240901,319126,hi,hesitation_pause,801.39,803.59,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.4244",gap_clips/319126_gap_true_silence_hesitation_59f97fe4.wav
+240901,319126,hi,hesitation_pause,806.89,856.38,,"gap_label=true_silence_hesitation, rms=0.0095, flatness=0.2278",gap_clips/319126_gap_true_silence_hesitation_71722bd5.wav
+267155,754618,hi,hesitation_pause,287.2,289.71,,"gap_label=true_silence_hesitation, rms=0.0002, flatness=0.3187",gap_clips/754618_gap_true_silence_hesitation_62718a7b.wav
+267155,754618,hi,hesitation_pause,317.09,317.51,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.2984",gap_clips/754618_gap_true_silence_hesitation_e9d24494.wav
+267155,754618,hi,hesitation_pause,320.45,321.95,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=0.3447",gap_clips/754618_gap_true_silence_hesitation_5fd4a697.wav
+413240,1021370,hi,filled_pause,52.61,54.85,लगका हूँसेता आपाधरसे from this,matched_token=हूँ,clips/1021370_seg4_filled_pause_8e2ac89a.wav
+413240,1021370,hi,filled_pause,99.29,101.83,क्या आपुने भी भोभत साअह्र फण में की हूंगी,matched_token=अह,clips/1021370_seg15_filled_pause_22f5034f.wav
+413240,1021370,hi,prolongation,99.29,101.83,क्या आपुने भी भोभत साअह्र फण में की हूंगी,matched_token=अह,clips/1021370_seg15_prolongation_da38db68.wav
+413240,1021370,hi,filled_pause,120.81,123.21,कुई शरारत की हूँ कुई मस्ती की हूँ,matched_token=हूँ,clips/1021370_seg24_filled_pause_fb9ab0f1.wav
+413240,1021370,hi,filled_pause,315.68,320.32,अम लों काफी ही मस्टी खूर थे काफी हम लों मजब ज़े से होता है कुछ बच्छे होते है ,matched_token=ज़,clips/1021370_seg33_filled_pause_d089f544.wav
+413240,1021370,hi,filled_pause,476.24,506.64,तुब तो बदिन हमें आद याज़े अपने सब सब छ़र थे तोब लगल सब से बड़वली जो मस्ती करी थी तो उस दिन की मस्ती जा का जो मनोरंजन आद ज़से की अपना तोपीग बीजी भारे में है तो उस दिन काफी सब का मनोरंजन हुए और हम डोगो ,matched_token=ज़,clips/1021370_seg74_filled_pause_2addc33c.wav
+413240,1021370,hi,filled_pause,621.89,639.2,आंजे आंजी,matched_token=आं,clips/1021370_seg83_filled_pause_9e313dad.wav
+413240,1021370,hi,filled_pause,647.69,656.7,आंजे आ आतो सोगी कोंगomic क्ष stays,matched_token=आं,clips/1021370_seg86_filled_pause_73e801b8.wav
+413240,1021370,hi,filled_pause,778.45,780.89,स्कूल के ग्राूंथ में कोया आसी होँई हूँ ,matched_token=हूँ,clips/1021370_seg93_filled_pause_97a90f94.wav
+413240,1021370,hi,filled_pause,825.35,830.75,तो मुझे वो वाले जुते मिल जाएंगे जो मैं हमेशा से मतलप चाता हूँ जीके,matched_token=हूँ,clips/1021370_seg100_filled_pause_9aa2dbc4.wav
+413240,1021370,hi,filled_pause,861.45,865.05,तो उस दिन में बाचने के लिए मप्लप रेटी हूँँँँ,matched_token=हूँ,clips/1021370_seg110_filled_pause_a37b1009.wav
+11057,1020918,hi,filled_pause,243.89,274.29,तो रहा हमारी जैसे गेट के जो में गेट होता न एन वेज देए से एंटिग ती सब यहाँ निसामने पुँटीऊप खाएश हूँ बहुता हूँ तो हम गया है हम ती लोग बेटेग होए तो उस्पे एसक चला रहा था में बीच में बेटेग हो यह ती बीच यह ,matched_token=हूँ,clips/1020918_seg1_filled_pause_b60c7dc5.wav
+11057,1020918,hi,filled_pause,667.38,671.1,अबी इती ज़्टी होगे जुट्टी होगे जुट्टी होगे ,matched_token=ज़,clips/1020918_seg6_filled_pause_c801070c.wav
+11057,1020918,hi,filled_pause,945.07,1009.36,अग वो चीज जब जब चीज देखने को आद देखने मिलती है निशान देखने को बिट्ता तो वो चीज रिकोल जाती है ये निद मैंडवें यहा की चीज आमाइ साथ अदर जिगठना होती ये एक बाग ने चाएग बी बहाँ एक बार गी पक पताताता हूँ आपको ,matched_token=हूँ,clips/1020918_seg12_filled_pause_f644b06a.wav
+11057,1020918,hi,hesitation_pause,274.09,552.2,,"gap_label=true_silence_hesitation, rms=0.0058, flatness=0.5211",gap_clips/1020918_gap_true_silence_hesitation_b2e51543.wav
+93299,840793,hi,filled_pause,207.93,280.82,मैं पडके बतादेती हूँ ,matched_token=हूँ,clips/840793_seg10_filled_pause_05c11f6d.wav
+93299,840793,hi,filled_pause,609.73,643.62,अ अ अ अ अ जी भिल भहुट है ,matched_token=अ अ,clips/840793_seg40_filled_pause_9748fd89.wav
+93299,840793,hi,filled_pause,643.22,689.92,अ अ आ आ प अ अ अ यही ना अ अ सर ,matched_token=अ अ,clips/840793_seg41_filled_pause_7b3c6c57.wav
+93299,840793,hi,filled_pause,689.52,695.92,तो आप अं आपयकड से बोलेंना तो बोलते है की वो लोग भी तो हैए जो टीस्थ क्लीर कर जाते हैं.,matched_token=अं,clips/840793_seg42_filled_pause_0dcac06c.wav
+93299,840793,hi,filled_pause,719.52,749.92,भीच्टाडुग कोटा योंकी इस यन चिसो में मेहनात चाये तो सर पहले यीजो समेग तेन वारी दाद्दू बताते हैं तो उनहोने भी ज़से उस सम्य में प्लस्टु करी एक तो खेलते कि वो प्लस्टू भीए तक वानी जाती ती तब तो के तें कि ह,matched_token=ज़,clips/840793_seg45_filled_pause_4945aa47.wav
+93299,840793,hi,hesitation_pause,105.43,106.43,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/840793_gap_true_silence_hesitation_6e77d180.wav
+93299,840793,hi,hesitation_pause,203.22,208.13,,"gap_label=true_silence_hesitation, rms=0.0063, flatness=0.7387",gap_clips/840793_gap_true_silence_hesitation_772962c2.wav
+93299,840793,hi,hesitation_pause,505.14,541.12,,"gap_label=true_silence_hesitation, rms=0.0018, flatness=0.9128",gap_clips/840793_gap_true_silence_hesitation_f5f298ef.wav
+93299,840793,hi,hesitation_pause,607.93,609.93,,"gap_label=true_silence_hesitation, rms=0.0014, flatness=0.8693",gap_clips/840793_gap_true_silence_hesitation_8d6f86b7.wav
+93299,840793,hi,hesitation_pause,1087.82,1088.82,,"gap_label=true_silence_hesitation, rms=0.0000, flatness=1.0000",gap_clips/840793_gap_true_silence_hesitation_87ada782.wav
+350216,840781,hi,filled_pause,0.0,30.2,जिस गती की साथ भारत की अर्थबस्ता बड़री है असी बात नहीं है की नीचे नहीं जाती है लेकिन जिस गती की साथ बड़री है तो मैं 2545 तक भारत को एक विखसित राश्टर के रूप में देकता हूँ आगे बहुविष्य में इसके काफी सार,matched_token=हूँ,clips/840781_seg0_filled_pause_9793235e.wav
+350216,840781,hi,filled_pause,196.1,198.02,जिसकि क्रिए हमारे डिला हूँँँँँँँँँँँँँँँ ,matched_token=हूँ,clips/840781_seg6_filled_pause_38a0b009.wav
+350216,840781,hi,filled_pause,237.2,240.6,यरोप के अंदर है चाए आमेरिकाज में ,matched_token=अं,clips/840781_seg17_filled_pause_d9a746a6.wav
+350216,840781,hi,filled_pause,351.57,355.97,और आज कल जितने भी कोमप्टिषन नहुं के अंदर आप आप आप आप ज़िकल वेल्गी उसके बारे में आप ज़ोर जानती होंगी ,matched_token=अं,clips/840781_seg41_filled_pause_13919e92.wav
+350216,840781,hi,filled_pause,351.57,355.97,और आज कल जितने भी कोमप्टिषन नहुं के अंदर आप आप आप आप ज़िकल वेल्गी उसके बारे में आप ज़ोर जानती होंगी ,matched_token=ज़,clips/840781_seg41_filled_pause_bc47d4a6.wav
+350216,840781,hi,filled_pause,408.57,411.97,ज़से के में आपको यह सींपल फोंगी कमपनी के में आपको उदारन गे तो हुँ ,matched_token=ज़,clips/840781_seg47_filled_pause_c8eda8a1.wav
+350216,840781,hi,filled_pause,420.57,423.97,उसको अगर एसे आंप्ट्रोईज मिलेंगे जो रेशर्च और देबलप्लपन्ट में काम करेंगे ,matched_token=आं,clips/840781_seg50_filled_pause_556d582d.wav
+350216,840781,hi,filled_pause,852.45,882.85,वो कर पहायगा इसको अगर भीकल पी नी है आप नी के सकते है असका कुई हो रहें मेरा की हो रहें लख factory है जब आप एक सम देने जाते है में दे कि आँसकी ये डिसेपलें अगर अचकिन्सिस्सीए भाली हाँँर चीटे है पाच हर तो ,matched_token=ज़,clips/840781_seg79_filled_pause_c1eb80ce.wav
+350216,840781,hi,filled_pause,944.98,950.38,और जो बारत के अंदर यतना कुछ भी है विविश्तिता है जो भी है दुन्या में कही पे भी नहीं,matched_token=अं,clips/840781_seg84_filled_pause_bb42228a.wav
+350216,840781,hi,filled_pause,976.41,1021.72,आप आप आप अच्छतात की साफ हर ज़ेगे हों मेरी खाल से इसके लिए लोकल लोग जो होते है उनको कुछ आगे बड़के करना पड़ेगा और उस में सबसे बड़ सबसे बड़ जो एक जो क्रिदार होता है वो तो आपके नेता होते होते है अपके चुने,matched_token=ज़,clips/840781_seg87_filled_pause_943c79c1.wav
+350216,840781,hi,filled_pause,1021.32,1033.72,जो लोग केंडर खाम चोरी तो लोग के अँपने औगा एक एक उदार लाए है हमरे पस खाम चोरी का ,matched_token=अँ,clips/840781_seg88_filled_pause_f0154fd5.wav
+350216,840781,hi,filled_pause,1033.32,1038.72,लोग कामी नि करना जाते हैं तो लोग गे लेग एक तकत्टपे बहडे हूँए लोग जो है ,matched_token=हूँ,clips/840781_seg89_filled_pause_f51c836e.wav
+350216,840781,hi,filled_pause,1044.88,1088.69,अंके वेबार में अगर भिलकुल भी परीवरतन नहीं आगेगा तो भारत तोजर पैंटाली इस तक जैसा की तोपिक में लिख्खावाया कुछ भी परीवरतन नहीं होगा लोग कुछ करनाई नहीं चाते है लोग भस यह चाते है कि कही से तो नमर का कै खाय,matched_token=अं,clips/840781_seg91_filled_pause_939688a2.wav
+350216,840781,hi,hesitation_pause,309.77,310.77,,"gap_label=true_silence_hesitation, rms=0.0005, flatness=0.6253",gap_clips/840781_gap_true_silence_hesitation_9d6d81e1.wav
+350216,840781,hi,hesitation_pause,447.77,455.94,,"gap_label=true_silence_hesitation, rms=0.0015, flatness=0.8112",gap_clips/840781_gap_true_silence_hesitation_c7c219c9.wav
